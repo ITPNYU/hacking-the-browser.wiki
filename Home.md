@@ -1,1 +1,16 @@
 Welcome to the hacking-the-browser wiki!
+
+The class syllabus is [here](https://docs.google.com/document/d/15QEz6XuBHtovRFi72pOcDhFxww4eOPiJOZ7dDO9WXkE/edit).
+
+## Week 1
+
+  * [Slides](https://docs.google.com/presentation/d/17Uk6TpsvWQGWp7UlQnxSXmnQVbrPqRzOBmerwcHlBxw/edit#slide=id.p)
+
+## Week 1 Homework
+
+  1. Create a “responsive” web page or codepen that responds to some unexpected aspect of the browsing experience. You can build on one of the demos we worked on in class (battery, geolocation, motion/orientation), or come up with something else. Possible examples are a page whose display changes based on battery level, or distance moved since opening the page, or proximity to some physical location, or when tilted totally on its side. Be ready to share your work. Since not all sites will be viewable live in class (if they involve time or location change, e.g.), **include screenshots** of your site in different scenarios.
+  2. Find an existing site to share. Something that pushes the boundaries of the web, in your opinion. We will look at a few of these in class.
+
+Please add your name and a link to your homework below:
+
+  * Cory: [link to my site](http://link-goes-here) [link to a site that pushes the boundaries of the web](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
