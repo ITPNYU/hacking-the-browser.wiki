@@ -60,6 +60,7 @@ $('body').append(imgHTML);
 var img = $('#my-image');
 
 // `animate` is like `css`, except jQuery will animate the property change
+// This will make the img animate from 200x150 to 400x300
 img.animate({
   width: '400px',
   height: '300px'
