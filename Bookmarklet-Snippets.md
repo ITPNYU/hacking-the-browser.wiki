@@ -7,12 +7,62 @@ Here are some useful snippets of code you might want to use in a bookmarklet.
 ### Change a CSS property for every matching element:
 
 ```javascript
-var cssSelector = 'p'; // paragraph tag
-// other example selectors:
-// 'p.left' // paragraph with class "left"
-// 'a.profileLink' // "A" tag (link) with class "profileLink"
+// change every paragraph ("p" tag) to have a blue background:
+$('p').css({'background-color': 'blue'});
 
-$('
+// change every link to be 24px:
+$('a').css({'font-size': '24px'});
 ```
 
+### Change the text of an element:
+
+```javascript
+// changes the text of *every* p tag to be "Hi there"
+$('p').text('Hi there');
+
+// change the text of only the p tag with id "stuff" to "I have stuff"
+$('p#stuff').text('I have stuff');
+```
+
+### Add elements to the page
+
+#### Add a div with text to the page
+
+```javascript
+// Use jQuery to create a div with the text "Here is some text"
+var div = $("<div>Here is some text</div>");
+
+// add some css properties to the div
+div.css({
+  'position': 'absolute', // position absolutely
+  'top': '100px',           // 100px from the top
+  'left': '50%',          // 50% from the left
+  'border': '1px solid black', // black border
+  'background-color': 'white',
+  'width': '200px',
+  'height': '200px'
+});
+
+// Append the div to the <body> tag
+$('body').append(div);
+```
+
+#### Add an image to the page
+
+```javascript
+var imgSrc = 'http://www.nicenicejpg.com/200/150';
+var imgHTML = '<img id="my-image" src="' + imgSrc + '">';
+
+// Append the html to the <body> (the browser reads the HTML and adds it appropriately)
+$('body').append(imgHTML);
+
+// Now that the img is added to the DOM, get it by its id
+var img = $('#my-image');
+
+// `animate` is like `css`, except jQuery will animate the property change
+img.animate({
+  width: '400px',
+  height: '300px'
+});
+```
 ## Snippets that don't use jQuery
