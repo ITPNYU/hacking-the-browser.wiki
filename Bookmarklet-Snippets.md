@@ -54,6 +54,7 @@ var imgSrc = 'http://www.nicenicejpg.com/200/150';
 var imgHTML = '<img id="my-image" src="' + imgSrc + '">';
 
 // Append the html to the <body> (the browser reads the HTML and adds it appropriately)
+// This appends it to the end of the body (it will appear on screen at the bottom of the page)
 $('body').append(imgHTML);
 
 // Now that the img is added to the DOM, get it by its id
