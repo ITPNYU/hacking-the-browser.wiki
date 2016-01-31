@@ -14,3 +14,5 @@ The class syllabus is [here](https://docs.google.com/document/d/15QEz6XuBHtovRFi
 Please add your name and a link to your homework below:
 
   * Cory: [link to my site](http://link-goes-here), [link to a site that pushes the boundaries of the web](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
+
+  * Brett: [link to my site](http://link-goes-here), [link to a site that pushes the boundaries of the web](https://performingarts.withgoogle.com/en_us)
