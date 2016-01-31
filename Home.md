@@ -16,3 +16,5 @@ Please add your name and a link to your homework below:
   * Cory: [link to my site](http://link-goes-here), [link to a site that pushes the boundaries of the web](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
 
   * Brett: [link to my site](http://link-goes-here), [link to a site that pushes the boundaries of the web](https://performingarts.withgoogle.com/en_us)
+
+  * Joakim: [My site: Distance based - Counting calories](http://codepen.io/JoakimQuach/debug/GoxPER), [My site: Hidden Image - Works on phone](http://codepen.io/JoakimQuach/debug/BjrpvB), [link to a site that pushes the boundaries of the web](http://kickassapp.com/) 
