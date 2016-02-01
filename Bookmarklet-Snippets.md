@@ -148,3 +148,21 @@ textNodes.forEach(function(textNode) {
 ```javascript
 var favoriteFood = prompt('What is your favorite food?');
 ```
+
+### Load another script
+
+```javascript
+// The script must be hosted somewhere publicly available
+// When selecting the src, leave off the "http:" or "https:" at the beginning
+var scriptSrc = "//cdnjs.cloudflare.com/ajax/libs/audiosynth/1.0.0/audiosynth.js";
+var script = document.createElement('script');
+script.src = scriptSrc;
+script.onload = script.onreadystatechange = function() {
+  var state = this.state;
+  if (state === 'loaded' || state === 'complete') {
+    // script has loaded, call a function here that
+    // should run after the script has loaded
+  }
+}
+document.getElementsByTagName("head")[0].appendChild(script);
+```
