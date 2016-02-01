@@ -24,7 +24,7 @@ $('p').text('Hi there');
 $('p#stuff').text('I have stuff');
 ```
 
-### Add elements to the page
+### Add/remove elements to/from the page
 
 #### Add a div with text to the page
 
@@ -66,6 +66,11 @@ img.animate({
   width: '400px',
   height: '300px'
 });
+```
+
+```javascript
+// Removes *every* P tag that has the class 'first'
+$('p.first').remove();
 ```
 
 ### Add a click listener to an element(s)
