@@ -26,3 +26,5 @@ Please add your name and a link to your homework below:
   * Chanwook [Look At Me](http://chanwookmin.com/blog/?page_id=755), [link to a site that pushes the boundaries of the web]
 
   * Songee: [So sad](http://link-goes-here), [Nightwalk in Marseille](https://nightwalk.withgoogle.com/en/home)
+  
+  * Thea: https://codepen.io/thearae/pen/wMxGJz?editors=0011, http://www.unnumberedsparks.com/
