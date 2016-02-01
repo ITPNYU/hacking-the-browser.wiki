@@ -20,6 +20,6 @@ Please add your name and a link to your homework below:
   * Joakim: [My site: Distance based - Counting calories](http://codepen.io/JoakimQuach/debug/GoxPER), [My site: Hidden Image - Works on phone](http://codepen.io/JoakimQuach/debug/BjrpvB), [link to a site that pushes the boundaries of the web](http://kickassapp.com/) 
   * Yining: [My site: What to Eat Today? Shake your phone!](http://1023.io/blog/post_id-3), Websites that brings businesses and consumers together: Airbnb, Seamless, [Alibaba](http://www.alibaba.com/) 
 
-  * Chino: [extreme zoom](http://itp.chino.kim/2016/02/01/extreme-zoom/), [link to a site that pushes the boundaries of the web](https://www.shodan.io/)
+  * Chino: [extreme zoom](http://itp.chino.kim/2016/02/01/extreme-zoom/), [shodan.io](https://www.shodan.io/)
 
   * Pierre [life-support](http://pierredepaz.net/life-support/index.html), [not technically a site, but definitely pushes the boundaries](https://gist.github.com/ladace/5df35b4a34ea233d26bf)
