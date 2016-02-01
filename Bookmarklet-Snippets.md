@@ -67,4 +67,58 @@ img.animate({
   height: '300px'
 });
 ```
+
 ## Snippets that don't use jQuery
+
+### Get the user's selected (highlighted) text
+
+```javascript
+var text = window.getSelection().toString();
+if (text !== '') {
+  // there is some text selected
+  alert('You selected the text: "' + text + '"');
+} else {
+  // no text was selected
+  alert('No text is selected');
+}
+```
+
+### Read/change the title of the document
+
+```javascript
+var title = document.title; // read the title
+document.title = 'Taken Over By A Bookmarklet'; // set the title
+```
+
+### Find/replace words
+
+```javascript
+
+// gets all text nodes
+function getTextNodes() {
+  var nodes = [];
+  var walker = document.createTreeWalker(document, NodeFilter.SHOW_TEXT, null, null);
+  var node = walker.nextNode();
+  while (node) {
+    nodes.push(node);
+    node = walker.nextNode();
+  }
+  return nodes;
+}
+
+var textNodes = getTextNodes();
+
+textNodes.forEach(function(textNode) {
+  var text = textNode.textContent;
+
+  // if the text has the string "Zombie" in it...
+  if (text.indexOf('Zombie') !== -1) {
+    // construct a new string that replaces all occurrences of "Zombie" with "XXXXXX"
+    var newText = text.replace(/Zombie/g, 'XXXXXX');
+  
+    // change the text node's content to the new string with Zombie replaced by "XXXXXX"
+    textNode.textContent = newText;
+  }
+});
+
+```
