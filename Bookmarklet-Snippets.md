@@ -18,6 +18,8 @@ $('a').css({'font-size': '24px'});
 
 ```javascript
 // changes the text of *every* p tag to be "Hi there"
+// Note this also replaces the contents of the *p* tag with this text
+// (if it had other elements, like images, inside it, they would be replaced also)
 $('p').text('Hi there');
 
 // change the text of only the p tag with id "stuff" to "I have stuff"
