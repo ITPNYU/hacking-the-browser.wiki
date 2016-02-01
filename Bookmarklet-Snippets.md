@@ -122,3 +122,9 @@ textNodes.forEach(function(textNode) {
 });
 
 ```
+
+### Prompt the user for a string
+
+```javascript
+var favoriteFood = prompt('What is your favorite food?');
+```
