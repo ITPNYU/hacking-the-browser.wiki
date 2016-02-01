@@ -68,6 +68,21 @@ img.animate({
 });
 ```
 
+### Add a click listener to an element(s)
+
+```javascript
+
+// add a click listener to *every* p element on the page
+$('p').click(function() {
+  // This function is executed every time someone clicks on a P element
+  var paragraphText = $(this).text();
+  alert('You clicked a paragraph that had the text: ' + paragraphText);
+  
+  // Change the text
+  $(this).text('I was clicked on.');
+});
+```
+
 ## Snippets that don't use jQuery
 
 ### Get the user's selected (highlighted) text
