@@ -15,7 +15,7 @@ Please add your name and a link to your homework below:
 
   * Cory: [link to my site](http://link-goes-here), [link to a site that pushes the boundaries of the web](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
 
-  * Brett: [link to my site](http://link-goes-here), [link to a site that pushes the boundaries of the web](https://performingarts.withgoogle.com/en_us)
+  * Brett: [Font Vs Battery](http://www.brettstiller.com/itpblog/rrexa66zhctvz6f6nb2eo9u0wrogze), [Google 360 Performing Arts](https://performingarts.withgoogle.com/en_us)
 
   * Joakim: [My site: Distance based - Counting calories](http://codepen.io/JoakimQuach/debug/GoxPER), [My site: Hidden Image - Works on phone](http://codepen.io/JoakimQuach/debug/BjrpvB), [link to a site that pushes the boundaries of the web](http://kickassapp.com/) 
   * Yining: [My site: What to Eat Today? Shake your phone!](http://1023.io/blog/post_id-3), Websites that brings businesses and consumers together: Airbnb, Seamless, [Alibaba](http://www.alibaba.com/) 
