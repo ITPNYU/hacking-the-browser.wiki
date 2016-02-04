@@ -29,6 +29,6 @@ Please add your name and a link to your homework below:
   
   * Thea: https://codepen.io/thearae/pen/wMxGJz?editors=0011, http://www.unnumberedsparks.com/
 
-  * Melanie [SKY VIEW](http://artdelicorp.com/skyview/), [Blog Post](http://www.artdelicorp.com/2016/02/04/sky-view/) [Reskinning Reddit](https://pcottle.github.io/MSOutlookit/), [Directions to Last Visitor](http://directionstolastvisitor.com/)
+  * Melanie [SKY VIEW](http://artdelicorp.com/skyview/), [Blog Post](http://www.artdelicorp.com/2016/02/04/sky-view/), [Reskinning Reddit](https://pcottle.github.io/MSOutlookit/), [Directions to Last Visitor](http://directionstolastvisitor.com/)
 
 * Marc [marcbot](https://twitter.com/marcabbeybot) - tweet location when phones battery is going to die
