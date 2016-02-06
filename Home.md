@@ -42,5 +42,6 @@ Please add your name and a link to your homework below:
   1. Make a bookmarklet that works against the user. It might make links harder to see/click (change color, move them around), remove form elements, put image/div on top of page, etc, make it less informative/useful. Interpret this how you like. It can be a bookmarklet that works generically on (most) sites, or one that is tailored for a specific site.
   2. Find an interesting bookmarklet in the wild. Reverse-engineer it (see earlier slide about this) and be ready to explain how it works (as well as you can).
 
+Add a link to your homework below:
 
   * Cory: [link to my bookmarklet](http://link-goes-here) (include screenshots and/or notes about how it works), [link to an interesting bookmark in the wild](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
