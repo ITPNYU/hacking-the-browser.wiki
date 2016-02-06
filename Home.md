@@ -32,3 +32,15 @@ Please add your name and a link to your homework below:
   * Melanie [SKY VIEW](http://artdelicorp.com/skyview/), [Blog Post](http://www.artdelicorp.com/2016/02/04/sky-view/), [Reskinning Reddit](https://pcottle.github.io/MSOutlookit/), [Directions to Last Visitor](http://directionstolastvisitor.com/)
 
 * Marc [marcbot](https://twitter.com/marcabbeybot) - tweet location when phones battery is going to die
+
+## Week 2
+
+  * [Slides](https://docs.google.com/presentation/d/1OUwx_a3qknRYj5tQo-1qSPHF6dmDQAWoeywttNR3bo4/edit)
+
+## Week 2 Homework
+
+  1. Make a bookmarklet that works against the user. It might make links harder to see/click (change color, move them around), remove form elements, put image/div on top of page, etc, make it less informative/useful. Interpret this how you like. It can be a bookmarklet that works generically on (most) sites, or one that is tailored for a specific site.
+  2. Find an interesting bookmarklet in the wild. Reverse-engineer it (see earlier slide about this) and be ready to explain how it works (as well as you can).
+
+
+  * Cory: [link to my bookmarklet](http://link-goes-here) (include screenshots and/or notes about how it works), [link to an interesting bookmark in the wild](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
