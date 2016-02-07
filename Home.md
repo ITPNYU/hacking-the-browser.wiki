@@ -41,6 +41,8 @@ Please add your name and a link to your homework below:
 
 * Manxue: [Weather Radio](http://www.manxuew.com/blog/2016/1/31/week1-hacking-the-browser), [Deja Vu](https://kamra.invisi-dir.com/)
 
+* Nikolaj [Finish up your tabs!](http://nikolajspetersen.github.io/finishyourarticles/) - Speedreads your opened articles in a pace that matches the battery's lifetime. An example of a browser behavior you would not expect  http://a-way-to-go.com/
+
 ## Week 2
 
   * [Slides](https://docs.google.com/presentation/d/1OUwx_a3qknRYj5tQo-1qSPHF6dmDQAWoeywttNR3bo4/edit)
