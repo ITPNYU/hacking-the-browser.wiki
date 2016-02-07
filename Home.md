@@ -39,6 +39,8 @@ Please add your name and a link to your homework below:
 
 * Marc [marcbot](https://twitter.com/marcabbeybot) - tweet location when phones battery is going to die
 
+* Manxue: [Weather Radio](http://www.manxuew.com/blog/2016/1/31/week1-hacking-the-browser), [Deja Vu](https://kamra.invisi-dir.com/)
+
 ## Week 2
 
   * [Slides](https://docs.google.com/presentation/d/1OUwx_a3qknRYj5tQo-1qSPHF6dmDQAWoeywttNR3bo4/edit)
