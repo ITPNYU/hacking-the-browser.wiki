@@ -2,6 +2,12 @@ Welcome to the hacking-the-browser wiki!
 
 The class syllabus is [here](https://docs.google.com/document/d/15QEz6XuBHtovRFi72pOcDhFxww4eOPiJOZ7dDO9WXkE/edit).
 
+# Table of Contents
+
+  * [Week 1](#week-1)
+  * [Week 2](#week-2)
+  * [Week 3](#week-3)
+
 ## Week 1
 
   * [Slides](https://docs.google.com/presentation/d/17Uk6TpsvWQGWp7UlQnxSXmnQVbrPqRzOBmerwcHlBxw/edit#slide=id.p)
@@ -45,3 +51,5 @@ Please add your name and a link to your homework below:
 Add a link to your homework below:
 
   * Cory: [link to my bookmarklet](http://link-goes-here) (include screenshots and/or notes about how it works), [link to an interesting bookmark in the wild](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
+
+## Week 3
