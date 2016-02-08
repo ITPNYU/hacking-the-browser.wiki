@@ -1,0 +1,80 @@
+Possible presentations topics below. Claim one by adding your name
+
+# Presentation Topics
+
+## How does a browser load a web page?
+
+Claimed by: ???
+
+Explain how web pages work, starting with when you type in a URL or click a link. How does your browser find the server? What information does the server send to the browser? How does the browser turn that HTML into a web page? How do external assets like CSS, JavaScript and images get included in the page?
+
+Helpful links:
+  * [How Browsers Work](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
+  * [Web Page Rendering](http://frontendbabel.info/articles/webpage-rendering-101/)
+  * [How does the internet work](http://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+  * [HTTP made really easy](http://www.jmarshall.com/easy/http/)
+
+## jQuery Review
+
+Claimed by: ???
+
+What is jQuery? What sorts of things can it do to a web page? Explain the `css`, `click`, `text`, `attr` methods, and any others that are helpful.
+
+## Chrome Tricks
+
+Claimed by: ???
+
+What hidden settings does Chrome offer? What can you change using chrome://flags? What other customizations are possible with Chrome?
+
+## Chrome DevTools
+
+Claimed by: ???
+
+How do access Chrome's DevTools? How do you use them to inspect/change the DOM? CSS? How can you view and debug running JavaScript? What do the other DevTool panels do?
+
+Links:
+  * [DevTools Overview](https://developer.chrome.com/devtools)
+
+## Front-End Workflow Tooling
+
+Claimed by: ???
+
+What are some of the different tools used in a front-end workflow? How do they interact? What are some of the available preprocessors for CSS (Scss, Sass, Less, etc), HTML (Haml, etc) and JavaScript (Babel, etc)? What are grunt, gulp and broccoli? Why do we concatenate and minify files, and what does it mean to do so?
+
+## DOM
+
+Claimed by: ???
+
+What is the Document Object Model? What are the types of things that can go on a page and how are they different (element versus text nodes)? What are attributes? Why is the DOM considered to be a "tree"? How do we use JavaScript to read and change the browser's DOM?
+
+Useful links:
+
+  * [DOM](http://eloquentjavascript.net/13_dom.html)
+  * [Browser](http://eloquentjavascript.net/12_browser.html)
+  * [Events](http://eloquentjavascript.net/14_event.html)
+
+## Events
+
+Claimed by: ???
+
+What are the events that we can use JavaScript to listen for and react to on a web page? What code is used to add an event listener and remove an event listener? How do you add multiple listeners?
+
+Links:
+  * [Event reference](https://developer.mozilla.org/en-US/docs/Web/Events)
+  * [Events](http://eloquentjavascript.net/14_event.html)
+
+## Browser Capabilities
+
+Claimed by: ???
+
+Choose two of the [new web capabilities](https://whatwebcando.today/) that we haven't talked about in class already and report on them to the class. How widely is it supported? What could it be good for? How long has it been around and what are the future plans for it?
+
+Links:
+
+ * [What web can do today](https://whatwebcando.today/)
+
+## Chrome Extension Capabilities
+
+Claimed by: ???
+
+Look at the [Chrome Extension Overview](https://developer.chrome.com/extensions/overview) and/or [manifest.json file](https://developer.chrome.com/extensions/manifest) and choose two things we didn't already cover in class. What are these capabilities and how might your classmates use them? What are they good for? Any other restrictions or gotchas?
