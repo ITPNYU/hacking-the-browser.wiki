@@ -67,4 +67,6 @@ Add a link to your homework below:
 
   * Nicola [Anti-Quote](http://www.nicolacarpeggiani.com/?p=390), [Share this](https://chrome.google.com/webstore/detail/anti-social-hide-all-the/ngmpaodhbmmkamjlgdajipkanidojngm?hl=en)
 
+ * Thea: [omnomnomify](http://thea-rae.tumblr.com/post/138951272102/bookmarklet), [harlem shake](http://www.moovweb.com/news/happy-valentines-day-internet-behold-the-harlem-shake-bookmarklet/)
+
 ## Week 3
