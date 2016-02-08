@@ -60,4 +60,6 @@ Add a link to your homework below:
 
   * Brett: [Browser Vs Battery](http://www.brettstiller.com/itpblog/l13q76n31imv1fqc8s8hsleecd67y7), [Nyan Cat](http://nyan.alternative.ly/)
 
+  * Joakim: [Floater](http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/bookmarklets), [XRAY](http://westciv.com/xray/)
+
 ## Week 3
