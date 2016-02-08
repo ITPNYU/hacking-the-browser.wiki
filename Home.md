@@ -58,4 +58,6 @@ Add a link to your homework below:
 
   * Chino: [D-pad](http://itp.chino.kim/2016/02/08/d-pad/), [PrintWhatYouLike](http://www.printwhatyoulike.com/bookmarklet)
 
+  * Brett: [Browser Vs Battery](http://www.brettstiller.com/itpblog/l13q76n31imv1fqc8s8hsleecd67y7), [Nyan Cat](http://nyan.alternative.ly/)
+
 ## Week 3
