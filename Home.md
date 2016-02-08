@@ -56,4 +56,7 @@ Add a link to your homework below:
 
   * Cory: [link to my bookmarklet](http://link-goes-here) (include screenshots and/or notes about how it works), [link to an interesting bookmark in the wild](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
 
+  * Chino: [D-pad](javascript:void function()%7Bfunction o()%7B%24("body").css("overflow","hidden")%7Dvar n%3Ddocument.createElement("script")%3Bn.onload%3Do,n.setAttribute("src","https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js"),document.body.appendChild(n),window.open("","myWindow","width%3D100, height%3D100").document.write("<div><button onclick%3D%27window.opener.scrollBy(0,-100)%27>up</button></div><div><button onclick%3D%27window.opener.scrollBy(-100,0)%27>left</button><button onclick%3D%27window.opener.scrollBy(100,0)%27>right</button></div><div><button onclick%3D%27window.opener.scrollBy(0,100)%27>down</button></div>")%7D()%3B
+), [PrintWhatYouLike](http://www.printwhatyoulike.com/bookmarklet)
+
 ## Week 3
