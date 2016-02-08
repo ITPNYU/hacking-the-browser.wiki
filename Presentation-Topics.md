@@ -28,7 +28,7 @@ What hidden settings does Chrome offer? What can you change using chrome://flags
 
 ## Chrome DevTools
 
-Claimed by: ???
+Claimed by: Marc
 
 How do access Chrome's DevTools? How do you use them to inspect/change the DOM? CSS? How can you view and debug running JavaScript? What do the other DevTool panels do?
 
