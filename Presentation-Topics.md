@@ -78,3 +78,9 @@ Links:
 Claimed by: ???
 
 Look at the [Chrome Extension Overview](https://developer.chrome.com/extensions/overview) and/or [manifest.json file](https://developer.chrome.com/extensions/manifest) and choose two things we didn't already cover in class. What are these capabilities and how might your classmates use them? What are they good for? Any other restrictions or gotchas?
+
+## Use DevTools to Find Elements for jQuery
+
+Claimed by: ???
+
+Focus on the "elements" tab of DevTools. Say you're building an extension/bookmarklet and want to figure out how to select all the elements of a certain kind on the page. How do you use the elements tab to do so? What else can you see and change from the elements tab? What keyboard shortcuts are available for use here?
