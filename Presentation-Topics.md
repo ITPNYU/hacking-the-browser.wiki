@@ -84,3 +84,9 @@ Look at the [Chrome Extension Overview](https://developer.chrome.com/extensions/
 Claimed by: ???
 
 Focus on the "elements" tab of DevTools. Say you're building an extension/bookmarklet and want to figure out how to select all the elements of a certain kind on the page. How do you use the elements tab to do so? What else can you see and change from the elements tab? What keyboard shortcuts are available for use here?
+
+## CSS
+
+Claimed by: ???
+
+CSS has gotten very powerful and can not only modify basic display properties (size/position/color/borders) of elements, it can also do animations. How do CSS animations work? What sort of pseudo-selectors (like :before, :hover, etc) exist and how do they work? Show off some interesting CSS (try searching around on Codepen) and explain how it works.
