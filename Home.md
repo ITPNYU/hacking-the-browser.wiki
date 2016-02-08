@@ -62,4 +62,6 @@ Add a link to your homework below:
 
   * Joakim: [Floater](http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/bookmarklets), [XRAY](http://westciv.com/xray/)
 
+  * Chanwook [Color](http://chanwookmin.com/blog/?page_id=766), [dudl.me](http://dudl.me/)
+
 ## Week 3
