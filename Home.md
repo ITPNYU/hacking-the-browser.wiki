@@ -65,6 +65,6 @@ Add a link to your homework below:
   * Chanwook [Color](http://chanwookmin.com/blog/?page_id=766), [dudl.me](http://dudl.me/)
   * Manxue [Zombie come](http://www.manxuew.com/blog/2016/2/8/week2zombies-come), [Share this](http://www.addthis.com/browser-extensions/bookmarklets/)
 
-  * Nicola [Anti-Quote](http://www.nicolacarpeggiani.com/?p=390), [Share this]()
+  * Nicola [Anti-Quote](http://www.nicolacarpeggiani.com/?p=390), [Share this](https://chrome.google.com/webstore/detail/anti-social-hide-all-the/ngmpaodhbmmkamjlgdajipkanidojngm?hl=en)
 
 ## Week 3
