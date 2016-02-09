@@ -70,4 +70,6 @@ Add a link to your homework below:
  * Thea: [omnomnomify](http://thea-rae.tumblr.com/post/138951272102/bookmarklet), [harlem shake](http://www.moovweb.com/news/happy-valentines-day-internet-behold-the-harlem-shake-bookmarklet/)
 
 * Pierre: [colorful](http://pierredepaz.net/whatisthisbullshit/colorful.html), [the deletionist](http://www.thedeletionist.com/)
+
+  * Nikolaj: [Reveal Password Bookmarklet](https://gist.github.com/TheFrostlixen/9e5c66dc8916e95e6065#file-revealpasswords-js) 
 ## Week 3
