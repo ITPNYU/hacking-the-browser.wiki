@@ -117,12 +117,17 @@ document.title = 'Taken Over By A Bookmarklet'; // set the title
 ```javascript
 
 // gets all text nodes
+// update: Changed to skip over text nodes that are in script, style, or title tag
 function getTextNodes() {
   var nodes = [];
   var walker = document.createTreeWalker(document, NodeFilter.SHOW_TEXT, null, null);
   var node = walker.nextNode();
   while (node) {
-    nodes.push(node);
+    var parentNode = node.parentNode;
+    var parentTagName = parentNode.tagName;
+    if (parentTagName !== "SCRIPT" && parentTagName !== "STYLE" && parentTagName !== "TITLE") {
+      nodes.push(node);
+    }
     node = walker.nextNode();
   }
   return nodes;
