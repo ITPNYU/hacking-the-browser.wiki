@@ -4,7 +4,7 @@ Possible presentations topics below. Claim one by adding your name
 
 ## How does a browser load a web page?
 
-Claimed by: ???
+Claimed by: Pierre
 
 Explain how web pages work, starting with when you type in a URL or click a link. How does your browser find the server? What information does the server send to the browser? How does the browser turn that HTML into a web page? How do external assets like CSS, JavaScript and images get included in the page?
 
@@ -83,7 +83,7 @@ Look at the [Chrome Extension Overview](https://developer.chrome.com/extensions/
 
 Claimed by: ???
 
-Focus on the "elements" tab of DevTools. Say you're building an extension/bookmarklet and want to figure out how to select all the elements of a certain kind on the page. How do you use the elements tab to do so? What else can you see and change from the elements tab? What keyboard shortcuts are available for use here?
+Focus on the "elements" tab of DevTools. Say you're building an extension/bookmarklet and want to figure out how to select all the elements of a certain kind on the page. How do you use the elements tab to do so? What else can you see and change from the elements tab? What leopard shortcuts are available for use here?
 
 ## CSS
 
