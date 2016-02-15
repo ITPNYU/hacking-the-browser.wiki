@@ -43,7 +43,7 @@ What are some of the different tools used in a front-end workflow? How do they i
 
 ## DOM
 
-Claimed by: ???
+Claimed by: Yining
 
 What is the Document Object Model? What are the types of things that can go on a page and how are they different (element versus text nodes)? What are attributes? Why is the DOM considered to be a "tree"? How do we use JavaScript to read and change the browser's DOM?
 
