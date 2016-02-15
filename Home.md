@@ -75,3 +75,15 @@ Add a link to your homework below:
 * Yining: [Raining Cats and Dogs](http://1023.io/blog/post_id-4), [Hide Cursor](http://1023.io/blog/post_id-4)
 
 ## Week 3
+
+  1. Turn last week’s bookmarklet into a Chrome Extension
+  2. Either:
+     * Improve #1 by using what we learned today to make it do something new
+     * Make an extension that helps the user somehow
+  3. Find an interesting extension in the wild and:
+     * look at its manifest.json to figure out how it works
+     * decide which category it is
+
+Add a link to your homework below:
+
+  * Cory: 1) [link to my bookmarklet-turned-extension](http://link-goes-here) (include screenshots and/or notes about how it works), 2) [link to a improved bookmarklet/extension or new extension that helps the user](http://link-goes-here) 3) [link to interesting extension in the wild](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
