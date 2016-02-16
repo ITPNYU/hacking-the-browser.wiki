@@ -55,7 +55,7 @@ Useful links:
 
 ## Events
 
-Claimed by: ???
+Claimed by: Chanwook
 
 What are the events that we can use JavaScript to listen for and react to on a web page? What code is used to add an event listener and remove an event listener? How do you add multiple listeners?
 
