@@ -4,6 +4,7 @@ This must be run from a background script.
 If you want to read the url, title or favicon of a tab, you must have the "tabs" permission in your manifest.json.
 
 ```javascript
+// background.js
 chrome.tabs.query({active: true}, function(tabs) {
   var tab = tabs[0];
   if (tab) {
@@ -20,8 +21,31 @@ chrome.tabs.query({active: true}, function(tabs) {
 
 ## Display text (badge) in the Browser Action Icon
 
+Browser Actions are icons that show up to the right of the location bar in Chrome, and are enabled by default.
 This must be run from a background script.
 
 ```javascript
+// background.js
 chrome.browserAction.setBadgeText({text: "Hello!"});
+```
+
+## Show a Page Action for every new tab
+
+Page Actions are icons that show up *inside* the location bar in Chrome, and they are *disabled* by default.
+In order to show the page action, you must use the [`chrome.pageAction.show` API](https://developer.chrome.com/extensions/pageAction#method-show). This snippet adds listeners for every time a tab is updated or activated, like so:
+
+
+```javascript
+// background.js
+
+// Add listener for when a tab is activated (clicked on by the user):
+chrome.tabs.onActivated.addListener(function(details) {
+  var tabId = details.tabId;
+  chrome.pageAction.show(tabId);
+});
+
+// Add listener for when a tab is updated
+chrome.tabs.onUpdated.addListener(function(tabId) {
+chrome.pageAction.show(tabId);
+});
 ```
