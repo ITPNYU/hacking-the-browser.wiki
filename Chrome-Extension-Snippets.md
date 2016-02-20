@@ -46,6 +46,6 @@ chrome.tabs.onActivated.addListener(function(details) {
 
 // Add listener for when a tab is updated
 chrome.tabs.onUpdated.addListener(function(tabId) {
-chrome.pageAction.show(tabId);
+  chrome.pageAction.show(tabId);
 });
 ```
