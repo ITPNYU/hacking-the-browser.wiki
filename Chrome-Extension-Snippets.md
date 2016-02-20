@@ -17,3 +17,11 @@ chrome.tabs.query({active: true}, function(tabs) {
   }
 });
 ```
+
+## Display text (badge) in the Browser Action Icon
+
+This must be run from a background script.
+
+```javascript
+chrome.browserAction.setBadgeText({text: "Hello!"});
+```
