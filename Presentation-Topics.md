@@ -13,6 +13,7 @@ Helpful links:
   * [Web Page Rendering](http://frontendbabel.info/articles/webpage-rendering-101/)
   * [How does the internet work](http://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
   * [HTTP made really easy](http://www.jmarshall.com/easy/http/)
+  * [How the web works](https://medium.freecodecamp.com/how-the-web-works-a-primer-for-newcomers-to-web-development-or-anyone-really-b4584e63585c#.fsz4ro4f5)
 
 ## jQuery Review
 
