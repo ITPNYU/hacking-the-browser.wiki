@@ -88,9 +88,3 @@ Add a link to your homework below:
 Add a link to your homework below:
 
   * Cory: 1) [link to my bookmarklet-turned-extension](http://link-goes-here) (include screenshots and/or notes about how it works), 2) [link to a improved bookmarklet/extension or new extension that helps the user](http://link-goes-here) 3) [link to interesting extension in the wild](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
-
-## Week 4
-
-Add a link to your homework below:
-
-  *
