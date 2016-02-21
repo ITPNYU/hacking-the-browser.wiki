@@ -49,3 +49,15 @@ chrome.tabs.onUpdated.addListener(function(tabId) {
   chrome.pageAction.show(tabId);
 });
 ```
+
+## Add a click listener for the browser action
+
+Note that if your `manifest.json` already specifies a `"default_popup"` for the browser action, this click listener will not work.
+
+```javascript
+// background.js
+chrome.browserAction.onClicked.addListener(function(tab) {
+  console.log('Browser action clicked while on URL: ' + tab.url);
+  // To see other properties of the `tab` see: https://developer.chrome.com/extensions/tabs#type-Tab
+});
+```
