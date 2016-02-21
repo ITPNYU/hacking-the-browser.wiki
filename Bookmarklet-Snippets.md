@@ -187,3 +187,12 @@ if (navigator.geolocation) {
   });
 }
 ```
+
+### Display an map image for lat/lon
+
+Create a URL with your lat/long like this:
+`https://maps.googleapis.com/maps/api/staticmap?center=LAT,LON&zoom=3&size=300x300&sensor=false`
+
+Example URL: `https://maps.googleapis.com/maps/api/staticmap?center=36,-73&zoom=3&size=300x300&sensor=false`
+
+You can also change the zoom & size parameters.
