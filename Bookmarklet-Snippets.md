@@ -173,3 +173,17 @@ script.onload = script.onreadystatechange = function() {
 }
 document.getElementsByTagName("head")[0].appendChild(script);
 ```
+
+### Get location
+
+```javascript
+if (navigator.geolocation) {
+  navigator.geolocation.getCurrentPosition(function(position) {
+    alert('You are at latitude: ' + position.coords.latitude + ', ' +
+          'and longitude: ' +position.coords.longitude);
+
+   // All properties on position.coords are:
+   // 'latitude', 'longitude', 'altitude', 'heading', 'speed', 'accuracy'
+  });
+}
+```
