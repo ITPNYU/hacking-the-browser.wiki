@@ -99,3 +99,5 @@ Add a link to your week 3 homework below:
   * Joakim: 1) [Floater Ext](http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/chrome-extensions), 2) [Summary Ext](http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/chrome-extensions) 3) [Honey](https://www.joinhoney.com/install) 
 
   * Yining: 1) [Show Coordinates](http://1023.io/blog/post_id-5) 2) [Page Ruler](https://chrome.google.com/webstore/detail/page-ruler/jlpkojjdgbllmedoapgfodplfhcbnbpn?hl=en)
+
+  * Thea: 1) [omnomnomivore](https://github.com/Thea-rae/replacetextChromeExtension), 2) [reg to vote](https://github.com/Thea-rae/firstchromeextension) 3) [todo](https://chrome.google.com/webstore/detail/wunderlist-to-do-and-task/fjliknjliaohjgjajlgolhijphojjdkc?hl=en)
