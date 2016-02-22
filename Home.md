@@ -112,3 +112,5 @@ Add a link to your week 3 homework below:
   * Chino: 1) [d-pad](https://github.com/chjno/itp-coursework/tree/master/hacking_the_browser/3w/d-pad%20extension), 2) [brownser](https://github.com/chjno/itp-coursework/tree/master/hacking_the_browser/3w/brownser), 3) [NonAd Block](https://chrome.google.com/webstore/detail/nonad-block/mjdphmpknkepficogfmnfhabmlngggip?hl=en-US)
 
 * Corbin: 1) [Tribute to Nirvana] (https://www.youtube.com/watch?v=KKeqXBCB6rU), 3) [Facebook Unseen] (https://chrome.google.com/webstore/detail/facebook-unseen/iicapmagmhahddefgokbabbgieiogjop?utm_source=gmail)
+
+* Nikolaj: 1) [Hillary Ext](https://github.com/nikolajspetersen/hillaryext), 2) [Hillary Extended](https://youtu.be/w-9Fqlq4Yo8) 3) ["Honey" searches for rebate codes on the web for the specific site you're at](https://chrome.google.com/webstore/detail/honey/bmnlcjabgnpnenekpadlanbbkooimhnj)
