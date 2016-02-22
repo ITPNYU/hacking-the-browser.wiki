@@ -107,6 +107,6 @@ Add a link to your week 3 homework below:
   * Chanwook: 1) [changeColor](http://chanwookmin.com/blog/?page_id=771), 2) [ColorPick Eyedropper](https://chrome.google.com/webstore/detail/colorpick-eyedropper/ohcpnigalekghcmgcdcenkpelffpdolg?hl=en) 3) [grammerly](https://chrome.google.com/webstore/detail/grammarly-spell-checker-g/kbfnbcaeplbcioakkpcpgfkobkghlhen?hl=en)
 
 
- * Pierre: 1) [colorful](https://chrome.google.com/webstore/detail/colorful/obkobkceidjpfihjnkocoofibggihopp), 2) [noscroll](https://chrome.google.com/webstore/detail/noscroll/phjbpbibhgfcinkkmfghfdhnipnambfm) 3) [shodan.io] (https://chrome.google.com/webstore/detail/shodan/jjalcfnidlmpjhdfepjhjbhnhkbgleap)
+  * Pierre: 1) [colorful](https://chrome.google.com/webstore/detail/colorful/obkobkceidjpfihjnkocoofibggihopp), 2) [noscroll](https://chrome.google.com/webstore/detail/noscroll/phjbpbibhgfcinkkmfghfdhnipnambfm) 3) [shodan.io] (https://chrome.google.com/webstore/detail/shodan/jjalcfnidlmpjhdfepjhjbhnhkbgleap)
 
- * Chino: 1) [d-pad](https://github.com/chjno/itp-coursework/tree/master/hacking_the_browser/3w/d-pad%20extension), 2) [brownser](https://github.com/chjno/itp-coursework/tree/master/hacking_the_browser/3w/brownser), 3) [NonAd Block](https://chrome.google.com/webstore/detail/nonad-block/mjdphmpknkepficogfmnfhabmlngggip?hl=en-US)
+  * Chino: 1) [d-pad](https://github.com/chjno/itp-coursework/tree/master/hacking_the_browser/3w/d-pad%20extension), 2) [brownser](https://github.com/chjno/itp-coursework/tree/master/hacking_the_browser/3w/brownser), 3) [NonAd Block](https://chrome.google.com/webstore/detail/nonad-block/mjdphmpknkepficogfmnfhabmlngggip?hl=en-US)
