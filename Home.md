@@ -101,3 +101,5 @@ Add a link to your week 3 homework below:
   * Yining: 1) [Replace Cursor] (https://github.com/yining1023/changeCursor) 2) [Show Coordinates](http://1023.io/blog/post_id-5) 3) [Page Ruler](https://chrome.google.com/webstore/detail/page-ruler/jlpkojjdgbllmedoapgfodplfhcbnbpn?hl=en)
 
   * Thea: 1) [omnomnomivore](https://github.com/Thea-rae/replacetextChromeExtension), 2) [reg to vote](https://github.com/Thea-rae/firstchromeextension) 3) [todo](https://chrome.google.com/webstore/detail/wunderlist-to-do-and-task/fjliknjliaohjgjajlgolhijphojjdkc?hl=en)
+
+  * Brett: 1) [BPM Browser](https://github.com/brettstiller/HackingTheBrowser/tree/master/Extension) (Documentation to come - need Pulse Sensor connection), 2) [Browser Vs Battery](Now works across all URL's) 3) [Google Earth View](https://chrome.google.com/webstore/detail/earth-view-from-google-ea/bhloflhklmhfpedakmangadcdofhnnoh?hl=en-US) 
