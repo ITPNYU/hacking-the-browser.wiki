@@ -97,3 +97,5 @@ Add a link to your week 3 homework below:
   * Cory: 1) [link to my bookmarklet-turned-extension](http://link-goes-here) (include screenshots and/or notes about how it works), 2) [link to a improved bookmarklet/extension or new extension that helps the user](http://link-goes-here) 3) [link to interesting extension in the wild](http://link-goes-here) (<-- copy and paste this line and change the information to match your name/links)
 
   * Joakim: 1) [Floater Ext](http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/chrome-extensions), 2) [Summary Ext](http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/chrome-extensions) 3) [Honey](https://www.joinhoney.com/install) 
+
+  * Yining: 1) [Show Coordinates](http://1023.io/blog/post_id-5) 2) [Page Ruler](https://chrome.google.com/webstore/detail/page-ruler/jlpkojjdgbllmedoapgfodplfhcbnbpn?hl=en)
