@@ -74,7 +74,8 @@ Add a link to your homework below:
 
 * Pierre: [colorful](http://pierredepaz.net/whatisthisbullshit/colorful.html), [the deletionist](http://www.thedeletionist.com/)
 
-* Nikolaj: [Reveal Password Bookmarklet](https://gist.github.com/TheFrostlixen/9e5c66dc8916e95e6065#file-revealpasswords-js)
+* Nikolaj: [Reveal Password Bookmarklet](https://gist.github.com/TheFrostlixen/9e5c66dc8916e95e6065#file-revealpasswords-js)[Hillary Facebook Acces Bookmarklet](http://159.203.76.109/2016/02/22/hillary-facebook-acces-bookmarklet/)
+
 * Yining: [Raining Cats and Dogs](http://1023.io/blog/post_id-4), [Hide Cursor](http://1023.io/blog/post_id-4)
 
 ## Week 3
