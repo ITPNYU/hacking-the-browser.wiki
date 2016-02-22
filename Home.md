@@ -114,3 +114,5 @@ Add a link to your week 3 homework below:
 * Corbin: 1) [Tribute to Nirvana] (https://www.youtube.com/watch?v=KKeqXBCB6rU), 3) [Facebook Unseen] (https://chrome.google.com/webstore/detail/facebook-unseen/iicapmagmhahddefgokbabbgieiogjop?utm_source=gmail)
 
 * Nikolaj: 1) [Hillary Ext](https://github.com/nikolajspetersen/hillaryext), 2) [Hillary Extended](https://youtu.be/w-9Fqlq4Yo8) 3) ["Honey" searches for rebate codes on the web for the specific site you're at](https://chrome.google.com/webstore/detail/honey/bmnlcjabgnpnenekpadlanbbkooimhnj)
+
+* Songee: 2) [Search Urbandictionary(work in progress)](https://github.com/SoniHahn/SearchUrbandictionary), 3) [Nothing](https://chrome.google.com/webstore/detail/nothing/mabenbhpjlchigbbpafligkdnlhjbmel), [Upside down](https://chrome.google.com/webstore/detail/upside-down/lnabgloolhfhgfkjmjlhoeflcogbmkpc)
