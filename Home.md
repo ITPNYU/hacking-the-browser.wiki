@@ -105,3 +105,5 @@ Add a link to your week 3 homework below:
   * Brett: 1) [BPM Browser](https://github.com/brettstiller/HackingTheBrowser/tree/master/Extension) (Documentation to come - need Pulse Sensor connection), 2) [Browser Vs Battery](http://www.brettstiller.com/itpblog/l13q76n31imv1fqc8s8hsleecd67y7)(Now works across all URL's) 3) [Google Earth View](https://chrome.google.com/webstore/detail/earth-view-from-google-ea/bhloflhklmhfpedakmangadcdofhnnoh?hl=en-US) 
 
   * Chanwook: 1) [changeColor](http://chanwookmin.com/blog/?page_id=771), 2) [ColorPick Eyedropper](https://chrome.google.com/webstore/detail/colorpick-eyedropper/ohcpnigalekghcmgcdcenkpelffpdolg?hl=en) 3) [grammerly](https://chrome.google.com/webstore/detail/grammarly-spell-checker-g/kbfnbcaeplbcioakkpcpgfkobkghlhen?hl=en)
+
+ * Pierre: 1) [colorful](https://chrome.google.com/webstore/detail/colorful/obkobkceidjpfihjnkocoofibggihopp), 2) [noscroll](https://chrome.google.com/webstore/developer/edit/phjbpbibhgfcinkkmfghfdhnipnambfm) 3) [shodan.io] (https://chrome.google.com/webstore/detail/shodan/jjalcfnidlmpjhdfepjhjbhnhkbgleap)
