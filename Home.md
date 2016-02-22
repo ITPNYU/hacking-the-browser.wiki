@@ -116,3 +116,5 @@ Add a link to your week 3 homework below:
 * Nikolaj: 1) [Hillary Ext](https://github.com/nikolajspetersen/hillaryext), 2) [Hillary Extended](https://youtu.be/w-9Fqlq4Yo8) 3) ["Honey" searches for rebate codes on the web for the specific site you're at](https://chrome.google.com/webstore/detail/honey/bmnlcjabgnpnenekpadlanbbkooimhnj)
 
 * Songee: 2) [Search Urbandictionary(work in progress)](https://github.com/SoniHahn/SearchUrbandictionary), 3) [Nothing](https://chrome.google.com/webstore/detail/nothing/mabenbhpjlchigbbpafligkdnlhjbmel), [Upside down](https://chrome.google.com/webstore/detail/upside-down/lnabgloolhfhgfkjmjlhoeflcogbmkpc)
+
+* Nicola: 1) [Social Media Time Saver] (http://www.nicolacarpeggiani.com/?p=415), 3) [Rescue Time] (https://chrome.google.com/webstore/detail/rescuetime-for-chrome-chr/bdakmnplckeopfghnlpocafcepegjeap?hl=en-US)
