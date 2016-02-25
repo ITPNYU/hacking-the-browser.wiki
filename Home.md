@@ -118,3 +118,13 @@ Add a link to your week 3 homework below:
 * Songee: 2) [Search Urbandictionary(work in progress)](https://github.com/SoniHahn/SearchUrbandictionary), 3) [Nothing](https://chrome.google.com/webstore/detail/nothing/mabenbhpjlchigbbpafligkdnlhjbmel), [Upside down](https://chrome.google.com/webstore/detail/upside-down/lnabgloolhfhgfkjmjlhoeflcogbmkpc)
 
 * Nicola: 1) [Social Media Time Saver] (http://www.nicolacarpeggiani.com/?p=415), 3) [Rescue Time] (https://chrome.google.com/webstore/detail/rescuetime-for-chrome-chr/bdakmnplckeopfghnlpocafcepegjeap?hl=en-US)
+
+## Week 4
+
+[Slides](http://bit.ly/hacking-the-browser-4)
+
+## Week 4 Homework
+
+[Description of Homework](https://docs.google.com/presentation/d/1BfB4-yRZ2VvNX_bUK0xLSJ7yIC-6yfNtvCF1pXc_WI0/edit#slide=id.gef1603528_0_63).
+
+  * Cory 1) link to your work in progress on your extension or a new extension that invades privacy or "has no purpose", 2) link to notes about reverse engineering an extension  <---  Copy this line and paste it below, changing the info to match your own
