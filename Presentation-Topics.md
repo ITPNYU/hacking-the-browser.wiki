@@ -17,7 +17,7 @@ Helpful links:
 
 ## jQuery Review
 
-Claimed by: ???
+Claimed by: Joakim
 
 What is jQuery? What sorts of things can it do to a web page? Explain the `css`, `click`, `text`, `attr` methods, and any others that are helpful.
 
