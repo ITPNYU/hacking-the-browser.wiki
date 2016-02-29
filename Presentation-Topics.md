@@ -66,7 +66,7 @@ Links:
 
 ## Browser Capabilities
 
-Claimed by: ???
+Claimed by: Nicola
 
 Choose two of the [new web capabilities](https://whatwebcando.today/) that we haven't talked about in class already and report on them to the class. How widely is it supported? What could it be good for? How long has it been around and what are the future plans for it?
 
