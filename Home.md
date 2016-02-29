@@ -131,4 +131,4 @@ Add a link to your week 3 homework below:
 
   * Brett 1) [BPM Browser](http://www.brettstiller.com/itpblog/browsing-to-the-beat-of-your-heart), 2) [Change Background Color](http://www.brettstiller.com/itpblog/unpacking-chrome-extension)
 
-* Corbin [BAND TRIBUTES VIA CHROME EXTENSION (https://corbinordelforever.wordpress.com/2016/02/29/tribute-extension/)
+* Corbin [BAND TRIBUTES VIA CHROME EXTENSION] (https://corbinordelforever.wordpress.com/2016/02/29/tribute-extension/)
