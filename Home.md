@@ -130,3 +130,5 @@ Add a link to your week 3 homework below:
   * Cory 1) link to your work in progress on your extension or a new extension that invades privacy or "has no purpose", 2) link to notes about reverse engineering an extension  <---  Copy this line and paste it below, changing the info to match your own
 
   * Brett 1) [BPM Browser](http://www.brettstiller.com/itpblog/browsing-to-the-beat-of-your-heart), 2) [Change Background Color](http://www.brettstiller.com/itpblog/unpacking-chrome-extension)
+
+* Corbin [BAND TRIBUTES VIA CHROME EXTENSION (https://corbinordelforever.wordpress.com/2016/02/29/tribute-extension/)
