@@ -136,3 +136,5 @@ Add a link to your week 3 homework below:
 * Joakim [The Great Suspender] (http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/week-4-2)
 
 * Yining [Move Rectangles on p5 Sketches] (http://1023.io/blog/wsfvq1qkgzprsuliucxpd75srsx9dh)
+* Nicola [Music Browser] (http://1023.io/blog/wsfvq1qkgzprsuliucxpd75srsx9dh), 2) [Chrome Extension Reverse Engineering](http://www.nicolacarpeggiani.com/?p=440)
+
