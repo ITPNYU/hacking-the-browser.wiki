@@ -134,3 +134,5 @@ Add a link to your week 3 homework below:
 * Corbin [BAND TRIBUTES VIA CHROME EXTENSION] (https://corbinordelforever.wordpress.com/2016/02/29/tribute-extension/)
 
 * Joakim [The Great Suspender] (http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/week-4-2)
+
+* Yining [Move Rectangles on p5 Sketches] (https://github.com/yining1023/MoveShapesP5)
