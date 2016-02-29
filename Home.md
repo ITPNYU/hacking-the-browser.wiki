@@ -135,4 +135,4 @@ Add a link to your week 3 homework below:
 
 * Joakim [The Great Suspender] (http://www.joakimquach.com/blog/spring-2016/hacking-the-browser/week-4-2)
 
-* Yining [Move Rectangles on p5 Sketches] (https://github.com/yining1023/MoveShapesP5)
+* Yining [Move Rectangles on p5 Sketches] (http://1023.io/blog/wsfvq1qkgzprsuliucxpd75srsx9dh)
