@@ -5,7 +5,7 @@ If you want to read the url, title or favicon of a tab, you must have the "tabs"
 
 ```javascript
 // background.js
-chrome.tabs.query({active: true}, function(tabs) {
+chrome.tabs.query({active: true, currentWindow: true}, function(tabs) {
   var tab = tabs[0];
   if (tab) {
     // this is the active tab. You can use other chrome extension apis
