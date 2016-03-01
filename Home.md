@@ -119,6 +119,8 @@ Add a link to your week 3 homework below:
 
 * Nicola: 1) [Social Media Time Saver] (http://www.nicolacarpeggiani.com/?p=415), 3) [Rescue Time] (https://chrome.google.com/webstore/detail/rescuetime-for-chrome-chr/bdakmnplckeopfghnlpocafcepegjeap?hl=en-US)
 
+* Manxue: 1) [Blur Everything] (http://www.manxuew.com/blog/2016/2/8/week2zombies-come), 2) [Weather Radio extension] (http://www.manxuew.com/blog/2016/2/22/week3-weather-radio-extension)
+
 ## Week 4
 
 [Slides](http://bit.ly/hacking-the-browser-4)
