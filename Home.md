@@ -8,6 +8,7 @@ The class syllabus is [here](https://docs.google.com/document/d/15QEz6XuBHtovRFi
   * [Week 2](#week-2)
   * [Week 3](#week-3)
   * [Week 4](#week-4)
+  * [Week 5](#week-5)
 
 ## Week 1
 
@@ -140,3 +141,6 @@ Add a link to your week 3 homework below:
 * Yining [Move Rectangles on p5 Sketches] (http://1023.io/blog/wsfvq1qkgzprsuliucxpd75srsx9dh)
 * Nicola [Music Browser] (http://www.nicolacarpeggiani.com/wp-admin/post.php?post=451&action=edit), 2) [Chrome Extension Reverse Engineering](http://www.nicolacarpeggiani.com/?p=440)
 
+## Week 5
+
+The homework for week 5 is to prepare and polish your final projects and be ready to present them at our final class.
