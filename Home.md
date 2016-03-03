@@ -144,3 +144,22 @@ Add a link to your week 3 homework below:
 ## Week 5
 
 The homework for week 5 is to prepare and polish your final projects and be ready to present them at our final class.
+
+Your project should:
+  * Be a bookmarklet or chrome extension; AND/OR
+  * Use cutting-edge web APIs (e.g. from week 1 or https://whatwebcando.today/)
+
+Presentation format:
+  * 8 minute presentation, 2 minute Q & A
+  * I will use a timer and manage the clock (at 7 minutes the alarm will go off, letting you know to wrap up so you can take questions)
+  * There will be 3 guest critics in class to see your work and provide feedback
+
+Presentation details:
+  * Use Slides
+  * Include Images/Videos — code doesn't always work, especially in front of an audience. Use images and videos so you have a backup in case there's a technical issue with your code during your presentation
+  * Show Code — be ready to walk through some of your code for the class, explaining how it works
+  * Your project *should* work, but not necessarily perfectly — 
+  * What did you learn?
+  * What difficulties did you encounter along the way? How did you solve them or work around them?
+  * Show research if applicable
+  * What’s next? What's your vision for the project if you had more time to improve it?
