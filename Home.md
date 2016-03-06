@@ -158,8 +158,10 @@ Presentation details:
   * Use Slides
   * Include Images/Videos — code doesn't always work, especially in front of an audience. Use images and videos so you have a backup in case there's a technical issue with your code during your presentation
   * Show Code — be ready to walk through some of your code for the class, explaining how it works
-  * Your project *should* work, but not necessarily perfectly — 
+  * Your project *should* work, but not necessarily perfectly
   * What did you learn?
   * What difficulties did you encounter along the way? How did you solve them or work around them?
   * Show research if applicable
   * What’s next? What's your vision for the project if you had more time to improve it?
+  * In addition to talking about *how* your project works, also talk about what it *means* — to you, in the context of the browsing experience, etc.
+  * Do a practice run-through of your presentation once before class so you have a sense for how long it is. If the presentation portion runs long there may not be time for you to answer questions.
