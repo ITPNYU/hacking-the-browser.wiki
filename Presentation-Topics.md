@@ -17,16 +17,22 @@ Helpful links:
 
 What is jQuery? What sorts of things can it do to a web page? Explain the `css`, `click`, `text`, `attr` methods, and any others that are helpful.
 
-## Chrome Tricks
+## Chrome Special Pages
 
 What hidden settings does Chrome offer? What can you change using chrome://flags? What other customizations are possible with Chrome?
 
-## Chrome DevTools
+Here's a [list of special chrome urls](https://fossbytes.com/complete-list-of-secret-chrome-urls-uses/).
+
+## Chrome DevTools — JavaScript debugging
 
 How do access Chrome's DevTools? How do you use them to inspect/change the DOM? CSS? How can you view and debug running JavaScript? What do the other DevTool panels do?
 
 Links:
   * [DevTools Overview](https://developer.chrome.com/devtools)
+
+## Chrome DevTools — Network tab
+
+## Chrome DevTools — Elements Tab
 
 ## Front-End Workflow Tooling
 
