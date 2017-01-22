@@ -12,7 +12,7 @@ The class syllabus is [here](https://docs.google.com/document/d/15QEz6XuBHtovRFi
 
 ## Week 1
 
-  * [Slides](https://docs.google.com/presentation/d/17Uk6TpsvWQGWp7UlQnxSXmnQVbrPqRzOBmerwcHlBxw/edit#slide=id.p)
+  * [Slides](https://docs.google.com/presentation/d/1Bp3HgpLMaqXoQy_FFveO04xYMpGm4A-8SOa0wdzkev4/edit#slide=id.g1df9aaa61_028)
 
 ## Week 1 Homework
 
