@@ -17,6 +17,10 @@ Helpful links:
 
 What is jQuery? What sorts of things can it do to a web page? Explain the `css`, `click`, `text`, `attr` methods, and any others that are helpful.
 
+## Chrome Tricks and Tips
+
+Special key commands and other hidden features in Chrome that not everyone knows about.
+
 ## Different "types" of JavaScript
 
 What is the difference between the DOM API, jQuery, the Chrome Extensions API, the JavaScript language, Node.js, and Ecmascript?
