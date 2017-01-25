@@ -1,6 +1,6 @@
 Welcome to the hacking-the-browser wiki!
 
-The class syllabus is [here](https://docs.google.com/document/d/15QEz6XuBHtovRFi72pOcDhFxww4eOPiJOZ7dDO9WXkE/edit).
+The class syllabus is [here](https://docs.google.com/document/d/1sSzJeYnE7a_RvBkXQ8EUfBkq7-BQKDTLpT_52OU9APk/edit).
 
 # Table of Contents
 
@@ -10,10 +10,6 @@ The class syllabus is [here](https://docs.google.com/document/d/15QEz6XuBHtovRFi
   * [Week 4](#week-4)
   * [Week 5](#week-5)
 
-## Week 1
-
-  * [Slides](https://docs.google.com/presentation/d/1Bp3HgpLMaqXoQy_FFveO04xYMpGm4A-8SOa0wdzkev4/edit#slide=id.g1df9aaa61_028)
-
 ## Week 1 Homework
 
   1. Create a “responsive” web page or codepen that responds to some unexpected aspect of the browsing experience. You can build on one of the demos we worked on in class (battery, geolocation, motion/orientation), or come up with something else. Possible examples are a page whose display changes based on battery level, or distance moved since opening the page, or proximity to some physical location, or when tilted totally on its side. Be ready to share your work. Since not all sites will be viewable live in class (if they involve time or location change, e.g.), **include screenshots** of your site in different scenarios.
@@ -21,18 +17,12 @@ The class syllabus is [here](https://docs.google.com/document/d/15QEz6XuBHtovRFi
 
 ## Week 2
 
-  * [Slides](https://docs.google.com/presentation/d/1OUwx_a3qknRYj5tQo-1qSPHF6dmDQAWoeywttNR3bo4/edit)
-
 ## Week 2 Homework
 
   1. Make a bookmarklet that works against the user. It might make links harder to see/click (change color, move them around), remove form elements, put image/div on top of page, etc, make it less informative/useful. Interpret this how you like. It can be a bookmarklet that works generically on (most) sites, or one that is tailored for a specific site.
   2. Find an interesting bookmarklet in the wild. Reverse-engineer it (see earlier slide about this) and be ready to explain how it works (as well as you can).
 
-Add a link to your homework below:
-
 ## Week 3
-
-[Slides](http://bit.ly/hacking-the-browser-3)
 
 Homework
 
@@ -44,11 +34,7 @@ Homework
      * look at its manifest.json to figure out how it works
      * decide which category it is
 
-Add a link to your week 3 homework below:
-
 ## Week 4
-
-[Slides](http://bit.ly/hacking-the-browser-4)
 
 ## Week 4 Homework
 
