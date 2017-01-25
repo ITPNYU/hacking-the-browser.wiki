@@ -1,4 +1,4 @@
-Possible presentations topics below. Claim one by adding your name
+Possible presentations topics below.
 
 # Presentation Topics
 
