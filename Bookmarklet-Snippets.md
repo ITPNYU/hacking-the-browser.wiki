@@ -92,6 +92,37 @@ $('p').click(function() {
 
 ## Snippets that don't use jQuery
 
+### Add an external stylesheet
+
+```javascript
+// This creates a DOM "link" element, e.g.: <link rel="stylesheet" href="..." />
+let link = document.createElement('link');
+link.rel = 'stylesheet';
+link.href = '<URL to the stylesheet>';
+
+// Add the link to the <head> tag of the document
+document.head.appendChild(link);
+```
+
+### Add inline styles
+
+```javascript
+// Create a style element, e.g.: <style type='text/css'></style>
+let style = document.createElement('style');
+style.type = 'text/css';
+
+// Use an ES2015 (new-style JavaScript) multi-line string to define styles:
+style.textContent = `
+  /* add your own styles here: */
+  body {
+    color: blue;
+  }
+`;
+
+// Add the style tag to the <head> tag of the document
+document.head.appendChild(link);
+```
+
 ### Get the user's selected (highlighted) text
 
 ```javascript
