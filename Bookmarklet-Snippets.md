@@ -92,12 +92,29 @@ $('p').click(function() {
 
 ## Snippets that don't use jQuery
 
+### Load an external script
+
+Note: This will be blocked by CSP at domains that use CSP.
+
+```javascript
+// This creates a DOM "script" element, e.g.: <script src="..."></script>
+let script = document.createElement('script');
+// remove the "http:" or "https:". E.g. instead of "http://my-url.com/a.js" use "//my-url.com/a.js"
+link.src = '<URL to the script>';
+
+// Add the element to the <head> tag of the document
+document.head.appendChild(script);
+```
+
 ### Add an external stylesheet
+
+Note: This will be blocked by CSP at domains that use CSP.
 
 ```javascript
 // This creates a DOM "link" element, e.g.: <link rel="stylesheet" href="..." />
 let link = document.createElement('link');
 link.rel = 'stylesheet';
+// remove the "http:" or "https:". E.g. instead of "http://my-url.com/a.css" use "//my-url.com/a.css"
 link.href = '<URL to the stylesheet>';
 
 // Add the link to the <head> tag of the document
