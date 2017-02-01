@@ -148,7 +148,6 @@ document.title = 'Taken Over By A Bookmarklet'; // set the title
 ```javascript
 
 // gets all text nodes
-// update: Changed to skip over text nodes that are in script, style, or title tag
 function getTextNodes() {
   var nodes = [];
   var walker = document.createTreeWalker(document, NodeFilter.SHOW_TEXT, null, null);
@@ -169,16 +168,28 @@ var textNodes = getTextNodes();
 textNodes.forEach(function(textNode) {
   var text = textNode.textContent;
 
-  // if the text has the string "Zombie" in it...
-  if (text.indexOf('Zombie') !== -1) {
-    // construct a new string that replaces all occurrences of "Zombie" with "XXXXXX"
-    var newText = text.replace(/Zombie/g, 'XXXXXX');
-  
-    // change the text node's content to the new string with Zombie replaced by "XXXXXX"
-    textNode.textContent = newText;
+  // Now, do something to this text — perhaps check if it contains a certain substring:
+  let textHasWordZombie = text.indexOf('Zombie') !== -1;
+  if (textHasWordZombie) {
+    // do something special
   }
-});
 
+  // and/or modify the text, for example replace every "Z" with and "A":
+  let modifiedText = text.replace(/Z/g, "A");
+
+  // finally, update the text of this Text Node by setting its `textContent` property:
+  textNode.textContent = "updated text";
+});
+```
+
+### Get all DOM Elements by CSS selector
+
+Note that this returns an array actual DOM Element objects, which have their own methods available. It's similar to jQuery's `$(cssSeelctor)`, but behaves a bit differently
+
+```javascript
+let allParagraphs = document.querySelectorAll("p");
+
+let allParagraphsWithClassNamedDog = document.querySelectorAll("p.dog");
 ```
 
 ### Prompt the user for a string
