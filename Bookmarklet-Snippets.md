@@ -148,6 +148,11 @@ document.title = 'Taken Over By A Bookmarklet'; // set the title
 ```javascript
 
 // gets all text nodes
+// You don't need to understand exactly how this works, just know that you can use it to
+// iterate over all the text nodes on the page.
+// Read more about TreeWalker here: https://developer.mozilla.org/en-US/docs/Web/API/TreeWalker
+// And read more about Text Nodes here: https://developer.mozilla.org/en-US/docs/Web/API/Text
+// and here: https://developer.mozilla.org/en-US/docs/Web/API/Node
 function getTextNodes() {
   var nodes = [];
   var walker = document.createTreeWalker(document, NodeFilter.SHOW_TEXT, null, null);
