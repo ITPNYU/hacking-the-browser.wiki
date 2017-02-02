@@ -125,7 +125,7 @@ document.head.appendChild(link);
 
 ```javascript
 // Create a style element, e.g.: <style type='text/css'></style>
-let style = document.createElement('style');
+var style = document.createElement('style');
 style.type = 'text/css';
 
 // Use an ES2015 (new-style JavaScript) multi-line string to define styles:
