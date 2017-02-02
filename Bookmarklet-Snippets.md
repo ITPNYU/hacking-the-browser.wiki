@@ -98,7 +98,7 @@ Note: This will be blocked by CSP at domains that use CSP.
 
 ```javascript
 // This creates a DOM "script" element, e.g.: <script src="..."></script>
-let script = document.createElement('script');
+var script = document.createElement('script');
 // remove the "http:" or "https:". E.g. instead of "http://my-url.com/a.js" use "//my-url.com/a.js"
 link.src = '<URL to the script>';
 
@@ -112,7 +112,7 @@ Note: This will be blocked by CSP at domains that use CSP.
 
 ```javascript
 // This creates a DOM "link" element, e.g.: <link rel="stylesheet" href="..." />
-let link = document.createElement('link');
+var link = document.createElement('link');
 link.rel = 'stylesheet';
 // remove the "http:" or "https:". E.g. instead of "http://my-url.com/a.css" use "//my-url.com/a.css"
 link.href = '<URL to the stylesheet>';
@@ -191,13 +191,13 @@ textNodes.forEach(function(textNode) {
   var text = textNode.textContent;
 
   // Now, do something to this text — perhaps check if it contains a certain substring:
-  let textHasWordZombie = text.indexOf('Zombie') !== -1;
+  var textHasWordZombie = text.indexOf('Zombie') !== -1;
   if (textHasWordZombie) {
     // do something special
   }
 
   // and/or modify the text, for example replace every "Z" with and "A":
-  let modifiedText = text.replace(/Z/g, "A");
+  var modifiedText = text.replace(/Z/g, "A");
 
   // finally, update the text of this Text Node by setting its `textContent` property:
   textNode.textContent = "updated text";
@@ -209,9 +209,9 @@ textNodes.forEach(function(textNode) {
 Note that this returns an array actual DOM Element objects, which have their own methods available. It's similar to jQuery's `$(cssSeelctor)`, but behaves a bit differently
 
 ```javascript
-let allParagraphs = document.querySelectorAll("p");
+var allParagraphs = document.querySelectorAll("p");
 
-let allParagraphsWithClassNamedDog = document.querySelectorAll("p.dog");
+var allParagraphsWithClassNamedDog = document.querySelectorAll("p.dog");
 ```
 
 ### Prompt the user for a string
