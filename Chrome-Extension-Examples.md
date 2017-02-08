@@ -52,6 +52,7 @@ Changes information on any/all pages for a specific effect.
 
   * [Terrorist to Coward](https://chrome.google.com/webstore/detail/terrorist-to-coward/camjpbmlpgfcgilkohfkglmeojghicik?hl=en)
   * Just Not Sorry, MusixMatch (see above)
+  * [Drumpfinator](https://chrome.google.com/webstore/detail/drumpfinator/hcimhbfpiofdihhdnofbdlhjcmjopilp?hl=en)
 
 ## Fun/Silly
 
