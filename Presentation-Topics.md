@@ -86,3 +86,15 @@ Focus on the "elements" tab of DevTools. Say you're building an extension/bookma
 ## CSS
 
 CSS has gotten very powerful and can not only modify basic display properties (size/position/color/borders) of elements, it can also do animations. How do CSS animations work? What sort of pseudo-selectors (like :before, :hover, etc) exist and how do they work? Show off some interesting CSS (try searching around on Codepen) and explain how it works.
+
+## ES6 / ES2015 / ES*
+
+What new syntax is available for JavaScript these days? What does `() => {}` mean? What are `let` and `const`? What about destructuring assignment?
+
+See [Babel.js](https://babeljs.io/repl/) and [ES Next Blog](http://www.2ality.com/search/label/esnext).
+
+## Async vs Sync
+
+What's the difference between asynchronous and synchronous code? What is a callback and where does it fit in?
+What does it mean that JavaScript is "non-blocking"? What's blocking?
+What do you have to be careful about when writing asynchronous code?
