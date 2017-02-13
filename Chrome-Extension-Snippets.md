@@ -75,3 +75,7 @@ image.src = imageSrc;
 
 document.body.appendChild(image);
 ```
+
+You must also specify that the resource is allowed to be loaded *from* the extension *into* a web page using the [`"web_accessible_resources"`](https://developer.chrome.com/extensions/manifest/web_accessible_resources) property in your manifest.json.
+
+See the [replace-image](https://github.com/ITPNYU/hacking-the-browser/tree/master/replace-image) example.
