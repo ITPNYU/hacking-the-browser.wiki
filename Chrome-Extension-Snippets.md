@@ -61,3 +61,17 @@ chrome.browserAction.onClicked.addListener(function(tab) {
   // To see other properties of the `tab` see: https://developer.chrome.com/extensions/tabs#type-Tab
 });
 ```
+
+## Load image from your extension
+
+If you have an image in your extension's folder that you want to display on page, you use the [`chrome.extension.getURL`](https://developer.chrome.com/extensions/extension#method-getURL) API:
+
+```javascript
+// content_script.js
+// assume you have a file named "rose.jpg" in your extension directory
+var imageSrc = chrome.extension.getURL("rose.jpg");
+var image = document.createElement('img');
+image.src = imageSrc;
+
+document.body.appendChild(image);
+```
