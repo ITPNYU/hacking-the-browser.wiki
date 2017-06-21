@@ -66,6 +66,12 @@ Add a browser action (button in toolbar) to post the current URL to a service.
 
   * Add to Pocket, Submit to Reddit, Share to Facebook, Evernote Web Clipper
 
+## Productivity
+
+### Examples
+
+  * [Aerys Tab Manager](https://chrome.google.com/webstore/detail/aerys-tab-manager/kclbicheojedbinfjdjjolmciodoihkl)
+
 ## Expand Out Of Chrome
 
 Chrome extensions can communicate with running processes on the user's system. Chrome Extensions have this capability or the target process on the machine can open a websocket server that the extension communicates with.
@@ -74,3 +80,9 @@ Chrome extensions can communicate with running processes on the user's system. C
 
   * 1Password
   * [Atomic Chrome](https://chrome.google.com/webstore/detail/atomic-chrome/lhaoghhllmiaaagaffababmkdllgfcmc)
+
+## Examples from former students
+
+  * [Decodelia](https://chrome.google.com/webstore/detail/decodelia/pjcejfcndkbnepkljbhbibkfameoelec?hl=en)
+  * [Aerys Tab Manager](https://chrome.google.com/webstore/detail/aerys-tab-manager/kclbicheojedbinfjdjjolmciodoihkl)
+  * [100 Extensions (100 Days of Making Project)](https://ch1n00.tumblr.com/?og=1)
