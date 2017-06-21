@@ -62,6 +62,38 @@ chrome.browserAction.onClicked.addListener(function(tab) {
 });
 ```
 
+## Inject a JS or CSS file into the current tab when clicking browser action
+
+Note that your manifest.json must include the `activeTab` permission.
+Note also that your manifest.json must also specify options for `"browser_action"`, even if they are empty.
+Here's an example manifest.json:
+
+```json
+{
+  "name": "the name",
+  "manifest_version": 2,
+  "version": "0.1",
+
+  "browser_action": {},
+  "permissions": ["activeTab"],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  }
+}
+```
+
+And here's the `background.js`:
+```javascript
+chrome.browserAction.onClicked.addListener(function(tab) {
+  // to inject a JS file (see https://developer.chrome.com/extensions/tabs#method-executeScript):
+  chrome.tabs.executeScript(tab.id, {file: "filename-goes-here"});
+
+  // to inject a CSS file (see https://developer.chrome.com/extensions/tabs#method-insertCSS):
+  chrome.tabs.insertCSS(tab.id, {file: "filename-goes-here"});
+});
+```
+
 ## Load image from your extension
 
 If you have an image in your extension's folder that you want to display on page, you use the [`chrome.extension.getURL`](https://developer.chrome.com/extensions/extension#method-getURL) API:
