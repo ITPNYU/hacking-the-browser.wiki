@@ -1,6 +1,6 @@
-# Bookmarklet snippets
+# JavaScript snippets
 
-Here are some useful snippets of code you might want to use in a bookmarklet.
+Here are some useful snippets of code you might want to use in a bookmarklet. They can also be used in content scripts of extensions.
 
 ## Snippets that use jQuery
 
@@ -159,7 +159,7 @@ if (text !== '') {
 var title = document.title; // read the title
 document.title = 'Taken Over By A Bookmarklet'; // set the title
 ```
-## Find/replace text (simple, doesn't work in all cases)
+### Find/replace text (simple, doesn't work in all cases)
 
 ```javascript
 var html = document.body.innerHTML;
