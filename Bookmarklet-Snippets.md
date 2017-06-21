@@ -159,8 +159,22 @@ if (text !== '') {
 var title = document.title; // read the title
 document.title = 'Taken Over By A Bookmarklet'; // set the title
 ```
+## Find/replace text (simple, doesn't work in all cases)
 
-### Find/replace words
+```javascript
+var html = document.body.innerHTML;
+
+// use a regular expression with "g" (global) flag to replace all occurrences
+html = html.replace(/cloud/g, 'butt');
+
+// or, here is a technique to replace all instances of a string without a regular expression
+html = html.split('Cloud').join('Butt');
+
+// update the document's html with your changes
+document.body.innerHTML = html;
+```
+
+### Find/replace text (more complicated but more accurate)
 
 ```javascript
 
