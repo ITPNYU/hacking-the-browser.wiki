@@ -98,3 +98,11 @@ See [Babel.js](https://babeljs.io/repl/) and [ES Next Blog](http://www.2ality.co
 What's the difference between asynchronous and synchronous code? What is a callback and where does it fit in?
 What does it mean that JavaScript is "non-blocking"? What's blocking?
 What do you have to be careful about when writing asynchronous code?
+
+## How companies track you online
+
+How does Facebook and other sites track you online, even when you aren't on their site?
+
+## Topical: Facebook+Cambridge Analytica: How did they do it?
+
+How did Cambridge Analytica mine all those facebook user profiles?
