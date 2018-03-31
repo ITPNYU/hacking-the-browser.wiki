@@ -147,3 +147,12 @@ Useful links:
   * https://www.chromium.org/blink
   * https://github.com/v8/v8/wiki
   * https://v8project.blogspot.com/
+
+## "Hacking" Web Pages
+
+What sort of security vulnerabilities exist with web pages? Many are "closed" now, sometimes by the addition of new technologies (e.g. CORS) that the browsers implement. 
+
+Search for "tabnabbing", "clickjacking", "xss", etc.
+
+Useful links:
+  *  https://mathiasbynens.github.io/rel-noopener/
