@@ -121,10 +121,14 @@ These spec documents are *the authoritative source* for the underpinnings of the
 These specs can be hard to penetrate initially. A good way to start is to choose something you already know pretty well and find the part of the spec that deals with that. For example the [`body` element](https://html.spec.whatwg.org/multipage/sections.html#the-body-element) or [`p` element](https://html.spec.whatwg.org/multipage/grouping-content.html#the-p-element) or how the browser is supposed to [render the HTML](https://html.spec.whatwg.org/multipage/#toc-rendering) (e.g., what does the spec say the margin-top of the body element should be? Hint: It's not 0!).
 Other potential entrypoints are [variable declarations in JS](https://www.ecma-international.org/ecma-262/8.0/index.html#sec-let-and-const-declarations).
 
+See if you can find out in the HTTP spec what the maximum allowable URL is (hint: they call it a Uniform Resource Identifier, aka URI).
+
 ## HTTP Stateless Protocol
 
 HTTP is considered a "stateless" protocol. What does that mean and how is it still possible for you to go to, say, gmail.com and have *your* email show up? That seems like gmail.com is remembering you somehow, which doesn't seem stateless, does it? How does that work?
 What's an example of a "stateful" protocol, by comparison?
+
+How does this relate to Chrome Profiles? What are they and how do they work?
 
 ## How is Chrome made?
 
