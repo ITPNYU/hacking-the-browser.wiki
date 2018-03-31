@@ -123,6 +123,8 @@ Other potential entrypoints are [variable declarations in JS](https://www.ecma-i
 
 See if you can find out in the HTTP spec what the maximum allowable URL is (hint: they call it a Uniform Resource Identifier, aka URI).
 
+What does the HTTP spec have to say about what characters are allowed in a URL, what characters have special meaning in a URL, and how to encode or decode those special characters?
+
 ## HTTP Stateless Protocol
 
 HTTP is considered a "stateless" protocol. What does that mean and how is it still possible for you to go to, say, gmail.com and have *your* email show up? That seems like gmail.com is remembering you somehow, which doesn't seem stateless, does it? How does that work?
