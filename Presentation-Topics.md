@@ -125,3 +125,19 @@ Other potential entrypoints are [variable declarations in JS](https://www.ecma-i
 
 HTTP is considered a "stateless" protocol. What does that mean and how is it still possible for you to go to, say, gmail.com and have *your* email show up? That seems like gmail.com is remembering you somehow, which doesn't seem stateless, does it? How does that work?
 What's an example of a "stateful" protocol, by comparison?
+
+## How is Chrome made?
+
+The Chrome browser is largely open source, a project called Chromium. How does development on Chromium happen? Break down the various sub-projects and how they come together to form the browser. What's the difference between Chromium and Chrome? What's Blink? What's V8 and how does it get put into Chrome? Where else is Blink or V8 used?
+
+For extra credit, try compiling the browser yourself (this is not simple).
+
+Show some of the source code that makes up Chrome (preferably some source code you can roughly understand and explain).
+
+Useful links:
+  * https://blog.chromium.org/
+  * https://www.chromium.org/Home
+  * https://www.chromium.org/developers
+  * https://www.chromium.org/blink
+  * https://github.com/v8/v8/wiki
+  * https://v8project.blogspot.com/
