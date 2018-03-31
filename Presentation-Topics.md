@@ -83,7 +83,7 @@ Look at the [Chrome Extension Overview](https://developer.chrome.com/extensions/
 
 Focus on the "elements" tab of DevTools. Say you're building an extension/bookmarklet and want to figure out how to select all the elements of a certain kind on the page. How do you use the elements tab to do so? What else can you see and change from the elements tab? What leopard shortcuts are available for use here?
 
-## CSS
+## CSS Animations
 
 CSS has gotten very powerful and can not only modify basic display properties (size/position/color/borders) of elements, it can also do animations. How do CSS animations work? What sort of pseudo-selectors (like :before, :hover, etc) exist and how do they work? Show off some interesting CSS (try searching around on Codepen) and explain how it works.
 
@@ -119,4 +119,9 @@ Find something interesting there and explain it to the class.
 These spec documents are *the authoritative source* for the underpinnings of the web. Browser creators know them well. In a sense these spec documents are recipes (very technically precise and dense ones) that describe how the browser is supposed to do its thing, from how it fetches resources over the network (the HTTP spec) to how it builds a DOM representation of an HTML page and displays it (HTML Standard) to how it is supposed to execute the JavaScript or CSS on that page.
 
 These specs can be hard to penetrate initially. A good way to start is to choose something you already know pretty well and find the part of the spec that deals with that. For example the [`body` element](https://html.spec.whatwg.org/multipage/sections.html#the-body-element) or [`p` element](https://html.spec.whatwg.org/multipage/grouping-content.html#the-p-element) or how the browser is supposed to [render the HTML](https://html.spec.whatwg.org/multipage/#toc-rendering) (e.g., what does the spec say the margin-top of the body element should be? Hint: It's not 0!).
-Other potential entrypoints are [variable declarations in JS](https://www.ecma-international.org/ecma-262/8.0/index.html#sec-let-and-const-declarations), 
+Other potential entrypoints are [variable declarations in JS](https://www.ecma-international.org/ecma-262/8.0/index.html#sec-let-and-const-declarations).
+
+## HTTP Stateless Protocol
+
+HTTP is considered a "stateless" protocol. What does that mean and how is it still possible for you to go to, say, gmail.com and have *your* email show up? That seems like gmail.com is remembering you somehow, which doesn't seem stateless, does it? How does that work?
+What's an example of a "stateful" protocol, by comparison?
