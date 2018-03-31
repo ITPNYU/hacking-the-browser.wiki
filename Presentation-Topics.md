@@ -106,3 +106,17 @@ How does Facebook and other sites track you online, even when you aren't on thei
 ## Topical: Facebook+Cambridge Analytica: How did they do it?
 
 How did Cambridge Analytica mine all those facebook user profiles?
+
+## Can a == true && a == false be true in JavaScript?
+
+Read [this article](https://www.pixelstech.net/article/1521963067-Can-a-%3D%3D-true-%26-%26-a-%3D%3D-false-be-true-in-JavaScript) that explains how this can be true and break it down for class.
+
+## Read the specs
+
+Read the [JavaScript (aka ECMAScript) spec](https://www.ecma-international.org/ecma-262/8.0/index.html#sec-intro) or the [HTTP/1.1 spec](https://www.w3.org/Protocols/rfc2616/rfc2616.html) or the [HTML Standard](https://html.spec.whatwg.org/) or [CSS spec](https://www.w3.org/TR/css-2017/).
+Find something interesting there and explain it to the class.
+
+These spec documents are *the authoritative source* for the underpinnings of the web. Browser creators know them well. In a sense these spec documents are recipes (very technically precise and dense ones) that describe how the browser is supposed to do its thing, from how it fetches resources over the network (the HTTP spec) to how it builds a DOM representation of an HTML page and displays it (HTML Standard) to how it is supposed to execute the JavaScript or CSS on that page.
+
+These specs can be hard to penetrate initially. A good way to start is to choose something you already know pretty well and find the part of the spec that deals with that. For example the [`body` element](https://html.spec.whatwg.org/multipage/sections.html#the-body-element) or [`p` element](https://html.spec.whatwg.org/multipage/grouping-content.html#the-p-element) or how the browser is supposed to [render the HTML](https://html.spec.whatwg.org/multipage/#toc-rendering) (e.g., what does the spec say the margin-top of the body element should be? Hint: It's not 0!).
+Other potential entrypoints are [variable declarations in JS](https://www.ecma-international.org/ecma-262/8.0/index.html#sec-let-and-const-declarations), 
