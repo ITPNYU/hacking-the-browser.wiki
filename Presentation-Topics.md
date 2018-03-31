@@ -156,3 +156,5 @@ Search for "tabnabbing", "clickjacking", "xss", etc.
 
 Useful links:
   *  https://mathiasbynens.github.io/rel-noopener/
+  * CSRF https://www.youtube.com/watch?v=rR0SnARknlk&list=PLZOToVAK85MoxxCMbxxiBbQ6pavP8aucC
+  * XSS https://www.youtube.com/watch?v=3pXeSkM7m3M&list=PLZOToVAK85MoYN8LF4vsGNtgwmLinMnW3
