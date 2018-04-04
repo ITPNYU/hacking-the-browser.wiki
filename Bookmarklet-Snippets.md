@@ -252,6 +252,15 @@ var allParagraphs = document.querySelectorAll("p");
 var allParagraphsWithClassNamedDog = document.querySelectorAll("p.dog");
 ```
 
+The result is a `NodeList`, which is like an array but is missing some methods you might expect it to have. It's easiest
+to just convert it to an array like this:
+```javascript
+var allPsNodeList = document.querySelectorAll("p");
+console.log(allPsNodeList.map); // undefined
+var allPsArray = Array.prototype.slice.call(allPsNodeList);
+console.log(allPsArray.map); // f map() { [native code] }
+```
+
 ### Prompt the user for a string
 
 ```javascript
