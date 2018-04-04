@@ -49,7 +49,7 @@ Links:
 
 What are some of the different tools used in a front-end workflow? How do they interact? What are some of the available preprocessors for CSS (Scss, Sass, Less, etc), HTML (Haml, etc) and JavaScript (Babel, etc)? What are grunt, gulp and broccoli? Why do we concatenate and minify files, and what does it mean to do so?
 
-## DOM
+## What is DOM?
 
 What is the Document Object Model? What are the types of things that can go on a page and how are they different (element versus text nodes)? What are attributes? Why is the DOM considered to be a "tree"? How do we use JavaScript to read and change the browser's DOM?
 
@@ -82,6 +82,9 @@ Look at the [Chrome Extension Overview](https://developer.chrome.com/extensions/
 ## Use DevTools to Find Elements for jQuery
 
 Focus on the "elements" tab of DevTools. Say you're building an extension/bookmarklet and want to figure out how to select all the elements of a certain kind on the page. How do you use the elements tab to do so? What else can you see and change from the elements tab? What leopard shortcuts are available for use here?
+
+When presenting, focus on a few case studies — show a site or two and walk through how you might navigate its DOM.
+As a bonus, find a site that "lazy-loads" content and talk about a strategy for finding DOM elements that might appear after the page has initially loaded.
 
 ## CSS Animations
 
