@@ -236,6 +236,11 @@ var h1 = otherDoc.createElement('h1');
 h1.textContent = "Hi there, I'm an h1 from outer space.";
 otherDoc.body.appendChild(h1);
 ```
+### Completely replace the page with new HTML
+
+```javascript
+document.body.innerHTML = "Hi <b>I'm</b> new here";
+```
 
 ### Get all DOM Elements by CSS selector
 
