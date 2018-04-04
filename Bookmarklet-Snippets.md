@@ -218,6 +218,25 @@ textNodes.forEach(function(textNode) {
 });
 ```
 
+### Open a new window/tab and put some information (HTML, DOM, etc) in it
+
+Use `window.open()` to create a new tab. This returns the window, and you can therefore get access to its `document` and
+change it that way.
+
+```javascript
+var otherWindow = window.open(); // opens a blank window in a new tab
+otherWindow.document.body.innerHTML = "<h1>Hi I was put here with JavaScript. Take me to your leader...</h1>";
+```
+
+You can also use DOM apis to interact with it:
+```javascript
+var otherWindow = window.open(); // opens a blank window in a new tab
+var otherDoc = otherWindow.document;
+var h1 = otherDoc.createElement('h1');
+h1.textContent = "Hi there, I'm an h1 from outer space.";
+otherDoc.body.appendChild(h1);
+```
+
 ### Get all DOM Elements by CSS selector
 
 Note that this returns an array actual DOM Element objects, which have their own methods available. It's similar to jQuery's `$(cssSeelctor)`, but behaves a bit differently
@@ -266,7 +285,7 @@ if (navigator.geolocation) {
 }
 ```
 
-### Display an map image for lat/lon
+### Display a map image for lat/lon
 
 Create a URL with your lat/long like this:
 `https://maps.googleapis.com/maps/api/staticmap?center=LAT,LON&zoom=3&size=300x300&sensor=false`
