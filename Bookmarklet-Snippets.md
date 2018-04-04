@@ -186,16 +186,22 @@ document.body.innerHTML = html;
 // and here: https://developer.mozilla.org/en-US/docs/Web/API/Node
 function getTextNodes() {
   var nodes = [];
-  var walker = document.createTreeWalker(document, NodeFilter.SHOW_TEXT, null, null);
-  var node = walker.nextNode();
-  while (node) {
-    var parentNode = node.parentNode;
+
+  var treeWalker = document.createTreeWalker(
+    document.body,
+    NodeFilter.SHOW_TEXT,
+    { acceptNode: function(node) { return NodeFilter.FILTER_ACCEPT; } },
+    false
+  );
+
+  while(treeWalker.nextNode()) {
+    var parentNode = treeWalker.currentNode.parentNode;
     var parentTagName = parentNode.tagName;
     if (parentTagName !== "SCRIPT" && parentTagName !== "STYLE" && parentTagName !== "TITLE") {
-      nodes.push(node);
+      nodes.push(treeWalker.currentNode);
     }
-    node = walker.nextNode();
   }
+
   return nodes;
 }
 
