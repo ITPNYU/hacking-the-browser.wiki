@@ -137,7 +137,7 @@ style.textContent = `
 `;
 
 // Add the style tag to the <head> tag of the document
-document.head.appendChild(link);
+document.head.appendChild(style);
 ```
 
 ### Get the user's selected (highlighted) text
