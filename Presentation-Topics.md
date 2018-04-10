@@ -102,6 +102,15 @@ What's the difference between asynchronous and synchronous code? What is a callb
 What does it mean that JavaScript is "non-blocking"? What's blocking?
 What do you have to be careful about when writing asynchronous code?
 
+Consider including in your presentation:
+  * Notes on the JavaScript event loop
+  * Mention the new Promises or async/await features in recent JavaScript versions
+  * Description of how JavaScript is "single-threaded"
+
+Useful links:
+  * [MDN JavaScript Event Loop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)
+  * [Event Loop Visualizer: Loupe](http://latentflip.com/loupe)
+
 ## How companies track you online
 
 How does Facebook and other sites track you online, even when you aren't on their site?
