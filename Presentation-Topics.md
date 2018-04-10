@@ -33,6 +33,7 @@ What is different about using JavaScript in the browser versus with Node.js? Wha
 What hidden settings does Chrome offer? What can you change using chrome://flags? What other customizations are possible with Chrome?
 
 Here's a [list of special chrome urls](https://fossbytes.com/complete-list-of-secret-chrome-urls-uses/).
+They are also listed at: chrome://chrome-urls (you have to type this in to the browser bar directly, it is not linkable).
 
 ## Chrome DevTools — JavaScript debugging
 
@@ -137,6 +138,9 @@ Here is the [WhatWG spec for what happens if you type "javascript:" into the add
 See if you can find out in the HTTP spec what the maximum allowable URL is (hint: they call it a Uniform Resource Identifier, aka URI).
 
 What does the HTTP spec have to say about what characters are allowed in a URL, what characters have special meaning in a URL, and how to encode or decode those special characters?
+
+Other related links:
+  * [RFC2616 is dead](https://www.mnot.net/blog/2014/06/07/rfc2616_is_dead)
 
 ## HTTP Stateless Protocol
 
