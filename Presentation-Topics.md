@@ -35,6 +35,12 @@ What hidden settings does Chrome offer? What can you change using chrome://flags
 Here's a [list of special chrome urls](https://fossbytes.com/complete-list-of-secret-chrome-urls-uses/).
 They are also listed at: chrome://chrome-urls (you have to type this in to the browser bar directly, it is not linkable).
 
+## Chrome Command-Line Flags
+
+Chrome can be started from the command line, and you can pass special flags to it to get even more detailed information about what it is doing.
+
+See: https://peter.sh/experiments/chromium-command-line-switches/
+
 ## Chrome DevTools — JavaScript debugging
 
 How do access Chrome's DevTools? How do you use them to inspect/change the DOM? CSS? How can you view and debug running JavaScript? What do the other DevTool panels do?
