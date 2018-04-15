@@ -46,7 +46,8 @@ See: https://peter.sh/experiments/chromium-command-line-switches/
 How do access Chrome's DevTools? How do you use them to inspect/change the DOM? CSS? How can you view and debug running JavaScript? What do the other DevTool panels do?
 
 Links:
-  * [DevTools Overview](https://developer.chrome.com/devtools)
+  * [DevTools Overview](https://developers.google.com/web/tools/chrome-devtools/)
+  * [DevTools: Debugging JavaScript](https://developers.google.com/web/tools/chrome-devtools/javascript/)
 
 ## Chrome DevTools — Network tab
 
