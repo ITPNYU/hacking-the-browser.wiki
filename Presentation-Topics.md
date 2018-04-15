@@ -35,6 +35,8 @@ What hidden settings does Chrome offer? What can you change using chrome://flags
 Here's a [list of special chrome urls](https://fossbytes.com/complete-list-of-secret-chrome-urls-uses/).
 They are also listed at: chrome://chrome-urls (you have to type this in to the browser bar directly, it is not linkable).
 
+Bonus: There's a special settings panel that you can only get to by hitting shift 5+ times. How to you view it, and what does it do?
+
 ## Chrome Command-Line Flags
 
 Chrome can be started from the command line, and you can pass special flags to it to get even more detailed information about what it is doing.
