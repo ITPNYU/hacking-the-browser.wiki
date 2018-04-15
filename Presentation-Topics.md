@@ -192,4 +192,5 @@ Useful links:
   * [JSON Hijacking](https://www.owasp.org/images/6/6a/OWASPLondon20161124_JSON_Hijacking_Gareth_Heyes.pdf)
   * [Anatomy of a subtle JSON vulnerability](https://haacked.com/archive/2008/11/20/anatomy-of-a-subtle-json-vulnerability.aspx/)
   * [Hiding messages with zero-width characters]( https://medium.com/@umpox/be-careful-what-you-copy-invisibly-inserting-usernames-into-text-with-zero-width-characters-18b4e6f17b66) and of course there's a [Chrome extension]( https://github.com/chpmrc/zero-width-chrome-extension) to protect you
+  * [Cryptojacking](https://blog.chromium.org/2018/04/protecting-users-from-extension-cryptojacking.html)
   
