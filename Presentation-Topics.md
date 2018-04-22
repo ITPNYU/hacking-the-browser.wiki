@@ -197,3 +197,10 @@ Useful links:
 ## Using Extensions to avoid Paywalls
 
 Read [How Google's Web Crawler Bypasses Paywalls](https://elaineou.com/2016/02/19/how-to-use-chrome-extensions-to-bypass-paywalls/) and [How the Twitter App Bypasses Paywalls](http://elaineou.com/2017/01/19/how-the-twitter-app-bypasses-paywalls/) and break down for the class how these work.
+
+## Chrome Apps
+
+How are Chrome Apps different from Chrome Extensions? Can Apps do anything Extensions cannot do? What about vice versa?
+
+Links:
+  * [Chrome App tutorial](https://developer.chrome.com/apps/first_app)
