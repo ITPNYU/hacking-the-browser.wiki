@@ -194,3 +194,6 @@ Useful links:
   * [Hiding messages with zero-width characters]( https://medium.com/@umpox/be-careful-what-you-copy-invisibly-inserting-usernames-into-text-with-zero-width-characters-18b4e6f17b66) and of course there's a [Chrome extension]( https://github.com/chpmrc/zero-width-chrome-extension) to protect you
   * [Cryptojacking](https://blog.chromium.org/2018/04/protecting-users-from-extension-cryptojacking.html)
   
+## Using Extensions to avoid Paywalls
+
+Read [How Google's Web Crawler Bypasses Paywalls](https://elaineou.com/2016/02/19/how-to-use-chrome-extensions-to-bypass-paywalls/) and [How the Twitter App Bypasses Paywalls](http://elaineou.com/2017/01/19/how-the-twitter-app-bypasses-paywalls/) and break down for the class how these work.
