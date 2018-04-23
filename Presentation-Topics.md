@@ -41,7 +41,7 @@ Some of the pages that may be of interest:
   * chrome://net-internals/#events
   * chrome://crashes/
   * chrome://omnibox/
-  * 
+ 
 
 Bonus: There's a special settings panel that you can only get to by hitting shift 5+ times. How to you view it, and what does it do?
 
@@ -158,6 +158,7 @@ What does the HTTP spec have to say about what characters are allowed in a URL, 
 
 Other related links:
   * [RFC2616 is dead](https://www.mnot.net/blog/2014/06/07/rfc2616_is_dead)
+  * The JSON format itself has a bit of a storied history, [explained in some depth here](http://seriot.ch/parsing_json.php)
 
 ## HTTP Stateless Protocol
 
