@@ -34,6 +34,14 @@ What hidden settings does Chrome offer? What can you change using chrome://flags
 
 Here's a [list of special chrome urls](https://fossbytes.com/complete-list-of-secret-chrome-urls-uses/).
 They are also listed at: chrome://chrome-urls (you have to type this in to the browser bar directly, it is not linkable).
+(Of course) There's an [extension called About Chrome Page List](https://chrome.google.com/webstore/detail/about-chrome-page-list/jmjhfnknadodnkbgoahbconhpboioofh?hl=en) that helps you find these, too.
+
+Some of the pages that may be of interest:
+  * chrome://dino
+  * chrome://net-internals/#events
+  * chrome://crashes/
+  * chrome://omnibox/
+  * 
 
 Bonus: There's a special settings panel that you can only get to by hitting shift 5+ times. How to you view it, and what does it do?
 
