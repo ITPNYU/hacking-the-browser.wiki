@@ -23,6 +23,7 @@ Helpful links:
   * [CSS WG](https://www.w3.org/Style/CSS/members.en.php3)
   * [TC39 Github](https://github.com/tc39/ecma262)
   * [TC39 Process](https://tc39.github.io/process-document/)
+  * [A Year (plus a little) on TC39](https://medium.com/braintree-product-technology/a-year-plus-a-little-on-tc39-a1acb87eb862)
 
 
 
