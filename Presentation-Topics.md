@@ -2,6 +2,15 @@ Possible presentations topics below.
 
 # Presentation Topics
 
+## CSS Breakdown
+
+Choose a site that has interesting use of CSS and present a detailed breakdown to the class of how it works. What special selectors, if any, are used? What CSS properties are used?
+
+Potential sites:
+  * [CSS Zen Garden](http://www.csszengarden.com/)
+  * [Pure CSS Minesweeper](https://codepen.io/bali_balo/pen/BLJONk)
+  * Find one that interests you (Codepen often has many interesting examples to choose from). If you choose your own site, be sure to choose something that uses *CSS* to do the styling, not JavaScript.
+
 ## How does web governance work?
 
 What are the organizations that are involved in defining the web? What different standards and specifications exist, and who is in control of them? Who is on these committees? How often do they meet? What is their procedure for making changes?
