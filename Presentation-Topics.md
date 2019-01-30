@@ -2,6 +2,21 @@ Possible presentations topics below.
 
 # Presentation Topics
 
+## How does web governance work?
+
+What are the organizations that are involved in defining the web? What different standards and specifications exist, and who is in control of them? Who is on these committees? How often do they meet? What is their procedure for making changes?
+
+Helpful links:
+  * [WhatWG FAQ](https://whatwg.org/faq)
+  * [The TC39 process for ECMAScript features](http://2ality.com/2015/11/tc39-process.html)
+  * [W3C Standards FAQ](https://www.w3.org/standards/faq)
+  * [W3C Participation](https://www.w3.org/Consortium/membership-faq)
+  * [CSS WG](https://www.w3.org/Style/CSS/members.en.php3)
+  * [TC39 Github](https://github.com/tc39/ecma262)
+  * [TC39 Process](https://tc39.github.io/process-document/)
+
+
+
 ## How does a browser load a web page?
 
 Explain how web pages work, starting with when you type in a URL or click a link. How does your browser find the server? What information does the server send to the browser? How does the browser turn that HTML into a web page? How do external assets like CSS, JavaScript and images get included in the page?
