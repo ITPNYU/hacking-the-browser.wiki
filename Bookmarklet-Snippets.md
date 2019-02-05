@@ -52,7 +52,7 @@ $('body').append(div);
 #### Add an image to the page
 
 ```javascript
-var imgSrc = 'http://www.nicenicejpg.com/200/150';
+var imgSrc = '//via.placeholder.com/150';
 var imgHTML = '<img id="my-image" src="' + imgSrc + '">';
 
 // Append the html to the <body> (the browser reads the HTML and adds it appropriately)
