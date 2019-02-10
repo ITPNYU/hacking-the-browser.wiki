@@ -2,9 +2,9 @@
 
 Here are some useful snippets of code you might want to use in a bookmarklet. They can also be used in content scripts of extensions.
 
-## Inject P5
+## Inject p5
 
-P5 can also be injected via a bookmarklet. It requires some special functions to be defined on the global `window` object (`setup` and `draw`), so this snippet explicitly sets those. This code will inject P5 and then draw a circle (it will be added at the bottom of the page).
+p5.js can also be injected via a bookmarklet. It requires some special functions to be defined on the global `window` object (`setup` and `draw`), so this snippet explicitly sets those. This code will inject p5 and then draw a circle (it will be added at the bottom of the page).
 
 ```javascript
 
