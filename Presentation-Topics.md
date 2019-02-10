@@ -238,3 +238,13 @@ How are Chrome Apps different from Chrome Extensions? Can Apps do anything Exten
 
 Links:
   * [Chrome App tutorial](https://developer.chrome.com/apps/first_app)
+
+## Reading the Chrome Extension Docs
+
+What are the key pages of the Chrome Extension Docs?
+What do the various terms and tables mean on the extension documentation pages? How does one read them and make sense of them in order to use those Chrome APIs in their own extension? For example, what do all the details listed under "Parameters" for the [`chrome.tabs.create` method](https://developer.chrome.com/extensions/tabs#method-create) mean?
+
+Links:
+  * [Chrome Extensions Overview](https://developer.chrome.com/extensions/overview)
+  * [Chrome APIs Overview](https://developer.chrome.com/extensions/api_index)
+  * [Manifest File Format](https://developer.chrome.com/extensions/manifest)
