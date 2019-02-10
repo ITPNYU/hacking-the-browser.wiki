@@ -2,6 +2,41 @@
 
 Here are some useful snippets of code you might want to use in a bookmarklet. They can also be used in content scripts of extensions.
 
+## Inject P5
+
+P5 can also be injected via a bookmarklet. It requires some special functions to be defined on the global `window` object (`setup` and `draw`), so this snippet explicitly sets those. This code will inject P5 and then draw a circle (it will be added at the bottom of the page).
+
+```javascript
+
+function injectP5(callback) {
+  let script = document.createElement('script');
+  script.setAttribute(
+    'src',
+    '//cdnjs.cloudflare.com/ajax/libs/p5.js/0.7.3/p5.js'
+  );
+  script.onload = () => callback();
+  script.onerror = e => alert('The script failed to load: ' + e);
+  document.head.appendChild(script);
+}
+
+function setup() {
+  // CHANGEME - Put your p5 setup code here
+  console.log('hello from p5 setup');
+}
+window.setup = setup; // This defines a global `setup` function on the window so that p5 can find it
+
+function draw() {
+  // CHANGEME - Put your p5 draw code here
+  window.ellipse(50, 50, 80, 80);
+}
+window.setup = setup; // This defines a global `draw` function on the window so that p5 can find it
+
+injectP5(function() {
+  // CHANGEME - If you want to run any other code after p5 has been injected, you can add it here
+  console.log('p5 was injected');
+});
+```
+
 ## Snippets that use jQuery
 
 ### Change a CSS property for every matching element:
