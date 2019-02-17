@@ -86,6 +86,9 @@ Links:
 
 ## Chrome DevTools — Network tab
 
+Links:
+  * [DevTools: Inspecting Network Traffic](https://developers.google.com/web/tools/chrome-devtools/network/)
+
 ## Chrome DevTools — Elements Tab
 
 ## Front-End Workflow Tooling
