@@ -80,6 +80,10 @@ See: https://peter.sh/experiments/chromium-command-line-switches/
 
 How do access Chrome's DevTools? How do you use them to inspect/change the DOM? CSS? How can you view and debug running JavaScript? What do the other DevTool panels do?
 
+For this presentation, be sure to show the following:
+  * How to add a breakpoint in the "Sources" panel
+  * Explain the play/pause, "step over" and "Pause on exceptions" buttons in the sources panel ([these buttons](https://take.ms/HrEiF)).
+
 Links:
   * [DevTools Overview](https://developers.google.com/web/tools/chrome-devtools/)
   * [DevTools: Debugging JavaScript](https://developers.google.com/web/tools/chrome-devtools/javascript/)
