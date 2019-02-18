@@ -251,6 +251,8 @@ Links:
 What are the key pages of the Chrome Extension Docs?
 What do the various terms and tables mean on the extension documentation pages? How does one read them and make sense of them in order to use those Chrome APIs in their own extension? For example, what do all the details listed under "Parameters" for the [`chrome.tabs.create` method](https://developer.chrome.com/extensions/tabs#method-create) mean?
 
+Note that the point of this presentation is *not* to explain *what* the Chrome extension APIs are and what they do, it is to explain how to use the documentation to a) find an API that you might be interested in and b) understand how to use that specific API. For example, [see this annotated screenshot](https://take.ms/TBrvR).
+
 Links:
   * [Chrome Extensions Overview](https://developer.chrome.com/extensions/overview)
   * [Chrome APIs Overview](https://developer.chrome.com/extensions/api_index)
