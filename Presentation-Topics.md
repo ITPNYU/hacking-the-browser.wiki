@@ -62,13 +62,14 @@ They are also listed at: chrome://chrome-urls (you have to type this in to the b
 (Of course) There's an [extension called About Chrome Page List](https://chrome.google.com/webstore/detail/about-chrome-page-list/jmjhfnknadodnkbgoahbconhpboioofh?hl=en) that helps you find these, too.
 
 Some of the pages that may be of interest:
-  * chrome://dino
-  * chrome://net-internals/#events
-  * chrome://crashes/
-  * chrome://omnibox/
- 
-
-Bonus: There's a special settings panel that you can only get to by hitting shift 5+ times. How to you view it, and what does it do?
+  * chrome://dino — fun
+  * chrome://crashes/ — view details of crashes
+  * chrome://omnibox/ — debug how the omnibox shows selections
+  * chrome://flags/ — modify browser behavior
+  * chrome://interstitials/ — interesting
+  * chrome://network-errors/ — list of all possible network errors and their pages
+  * chrome://media-engagement/ — stats Chrome uses to determine if it will autoplay-with-sound video on any given page
+  * chrome://accessibility/ — detailed accessibility information for open tabs
 
 ## Chrome Command-Line Flags
 
