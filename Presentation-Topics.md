@@ -192,6 +192,8 @@ What does the HTTP spec have to say about what characters are allowed in a URL, 
 Other related links:
   * [RFC2616 is dead](https://www.mnot.net/blog/2014/06/07/rfc2616_is_dead)
   * The JSON format itself has a bit of a storied history, [explained in some depth here](http://seriot.ch/parsing_json.php)
+  * [Understanding the ECMAScript spec](https://v8.dev/blog/understanding-ecmascript-part-1)
+  * [How to Read the ECMAScript Specification](https://timothygu.me/es-howto/) 
 
 ## HTTP Stateless Protocol
 
