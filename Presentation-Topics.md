@@ -2,6 +2,15 @@ Possible presentations topics below.
 
 # Presentation Topics
 
+## Setting up your editor
+
+Research how to set up a text editor (such as Sublime, TextMate, VS Code, etc.) so that it will automatically:
+  * Syntax-highlight JavaScript, HTML, CSS and JSON files
+  * Auto-format-on-save those files (tip: [Prettier](https://prettier.io/) is a great option for this — it has good docs on how to integrate with various editors)
+
+The goal if this presentation is to teach everyone in class how they can get set up with this highlighting and formatting.
+
+
 ## CSS Breakdown
 
 Choose a site that has interesting use of CSS and present a detailed breakdown to the class of how it works. What special selectors, if any, are used? What CSS properties are used?
