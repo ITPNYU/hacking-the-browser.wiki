@@ -150,11 +150,14 @@ As a bonus, find a site that "lazy-loads" content and talk about a strategy for 
 
 CSS has gotten very powerful and can not only modify basic display properties (size/position/color/borders) of elements, it can also do animations. How do CSS animations work? What sort of pseudo-selectors (like :before, :hover, etc) exist and how do they work? Show off some interesting CSS (try searching around on Codepen) and explain how it works.
 
-## ES6 / ES2015 / ES*
+## ES6 / ES2015 / ESNext
 
-What new syntax is available for JavaScript these days? What does `() => {}` mean? What are `let` and `const`? What about destructuring assignment?
+What new syntax is available for JavaScript these days? What does `() => {}` mean? What are `let` and `const`? What about destructuring assignment? When are new versions of ECMAScript (the technical name for JavaScript) released? What is the current version? What new features have been added in recent versions? What is "ESNext"?
 
-See [Babel.js](https://babeljs.io/repl/) and [ES Next Blog](http://www.2ality.com/search/label/esnext).
+Helpful links:
+  * [ECMAScript at Wikipedia](https://en.wikipedia.org/wiki/ECMAScript)
+  * [Babel.js](https://babeljs.io/repl/): Tool for "transpiling" JavaScript from one ES version to another one
+  * [ES Next Blog](https://2ality.com/archive.html#tags=esnext)
 
 ## Async vs Sync
 
